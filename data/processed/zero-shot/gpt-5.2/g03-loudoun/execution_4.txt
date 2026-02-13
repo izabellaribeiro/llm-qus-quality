@@ -1,0 +1,156 @@
+{
+  "defects": [
+    {
+      "story_id": 2,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "to research requirements and to select a service"
+    },
+    {
+      "story_id": 8,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "service levels, fees, plan review, permit, or inspection results"
+    },
+    {
+      "story_id": 10,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "complete and eligible for further technical review"
+    },
+    {
+      "story_id": 12,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "review the for compliance and subsequently approved or denied"
+    },
+    {
+      "story_id": 16,
+      "defect_type": "minimal.indicator_repetition",
+      "evidence": "submitted by the Applicant"
+    },
+    {
+      "story_id": 19,
+      "defect_type": "uniform.uniform",
+      "evidence": "As a staff member,"
+    },
+    {
+      "story_id": 20,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "Conduct and Track Plan Amendments and Planning Studies"
+    },
+    {
+      "story_id": 21,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "access, analyze and/or export"
+    },
+    {
+      "story_id": 24,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "validate compliance of an application with the Zoning Ordinance and impact approval/denial"
+    },
+    {
+      "story_id": 25,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "capture my response to the request in the system and also send a communication"
+    },
+    {
+      "story_id": 26,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "eligible and in compliance"
+    },
+    {
+      "story_id": 28,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "track hearing-related activities and due dates"
+    },
+    {
+      "story_id": 31,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "Support Hearing Execution, so that I can ensure all pre-hearing requirements"
+    },
+    {
+      "story_id": 34,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "track the outcome and record the impact"
+    },
+    {
+      "story_id": 36,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "monitor and effectively adjust workload"
+    },
+    {
+      "story_id": 38,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "Conduct a Plan Review Meeting with the Applicant and record the outcome"
+    },
+    {
+      "story_id": 39,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "approve, or fail or deny"
+    },
+    {
+      "story_id": 42,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "review the request and if approved, associate it"
+    },
+    {
+      "story_id": 43,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "results have been sent to the Applicant and any downstream steps are initiated"
+    },
+    {
+      "story_id": 45,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "track and manage bonds"
+    },
+    {
+      "story_id": 47,
+      "defect_type": "unique.identical",
+      "evidence": "As an Applicant, I want to Complete Building Development Project"
+    },
+    {
+      "story_id": 48,
+      "defect_type": "unique.identical",
+      "evidence": "As an Applicant, I want to Complete Building Development Project"
+    },
+    {
+      "story_id": 49,
+      "defect_type": "well_formed.no_role",
+      "evidence": "As a Customer,"
+    },
+    {
+      "story_id": 53,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "validate Customer compliance with code and regulations and provide results"
+    },
+    {
+      "story_id": 55,
+      "defect_type": "uniform.uniform",
+      "evidence": "As a l Staff member,"
+    },
+    {
+      "story_id": 56,
+      "defect_type": "well_formed.no_means",
+      "evidence": "I need to be notified"
+    },
+    {
+      "story_id": 58,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "associate it to the child parcel and address"
+    },
+    {
+      "story_id": 60,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "send the Notice Of Violation document to the property owner and log information"
+    }
+  ],
+  "summary": {
+    "total_stories": 60,
+    "total_defects": 29,
+    "defect_types_count": {
+      "atomic.conjunctions": 20,
+      "minimal.indicator_repetition": 1,
+      "uniform.uniform": 2,
+      "unique.identical": 2,
+      "well_formed.no_role": 1,
+      "well_formed.no_means": 1
+    }
+  }
+}

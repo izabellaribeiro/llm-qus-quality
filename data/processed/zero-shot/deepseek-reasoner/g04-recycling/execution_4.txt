@@ -1,0 +1,37 @@
+{
+  "defects": [
+    {
+      "story_id": 5,
+      "defect_type": "uniform.uniform",
+      "evidence": "I want to have a flexible pick up time"
+    },
+    {
+      "story_id": 12,
+      "defect_type": "uniform.uniform",
+      "evidence": "I want to choose a flexible pick up time"
+    },
+    {
+      "story_id": 16,
+      "defect_type": "uniform.uniform",
+      "evidence": "I want to be able to add or remove recycling facilities' information"
+    },
+    {
+      "story_id": 40,
+      "defect_type": "uniform.uniform",
+      "evidence": "I want to add recycling center information"
+    },
+    {
+      "story_id": 49,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "update my information and the type of material"
+    }
+  ],
+  "summary": {
+    "total_stories": 51,
+    "total_defects": 5,
+    "defect_types_count": {
+      "atomic.conjunctions": 1,
+      "uniform.uniform": 4
+    }
+  }
+}

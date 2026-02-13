@@ -1,0 +1,40 @@
+```json
+{
+  "defects": [
+    {
+      "story_id": 6,
+      "defect_type": "minimal.indicator_repetition",
+      "evidence": "so that so that"
+    },
+    {
+      "story_id": 27,
+      "defect_type": "minimal.brackets",
+      "evidence": "{0, 1/2, 1, 2, 3, 5, 8, etc.}"
+    },
+    {
+      "story_id": 34,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "selects a card and all are shown"
+    },
+    {
+      "story_id": 35,
+      "defect_type": "minimal.indicator_repetition",
+      "evidence": "I can see how his or her opinion has changed so"
+    },
+    {
+      "story_id": 53,
+      "defect_type": "minimal.indicator_repetition",
+      "evidence": "metrics on use of the game, so that I can see"
+    }
+  ],
+  "summary": {
+    "total_stories": 53,
+    "total_defects": 5,
+    "defect_types_count": {
+      "minimal.indicator_repetition": 3,
+      "minimal.brackets": 1,
+      "atomic.conjunctions": 1
+    }
+  }
+}
+```

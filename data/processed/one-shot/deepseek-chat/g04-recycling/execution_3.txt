@@ -1,0 +1,101 @@
+{
+  "defects": [
+    {
+      "story_id": 1,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "click on the address, so that it takes me to a new tab with Google Maps"
+    },
+    {
+      "story_id": 6,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "select different types of recyclable waste, so I have and get a list of facilities that accept each type and their opening hours"
+    },
+    {
+      "story_id": 6,
+      "defect_type": "minimal.indicator_repetition",
+      "evidence": "so I have and get a list"
+    },
+    {
+      "story_id": 9,
+      "defect_type": "well_formed.no_means",
+      "evidence": "As a user, I want to be able to view a map display of the public recycling bins around my area."
+    },
+    {
+      "story_id": 10,
+      "defect_type": "well_formed.no_means",
+      "evidence": "As a user, I want to be able to view a map display of the special waste drop off sites around my area."
+    },
+    {
+      "story_id": 11,
+      "defect_type": "well_formed.no_means",
+      "evidence": "As a user, I want to be able to view the safe disposal events currently being organised around my area."
+    },
+    {
+      "story_id": 12,
+      "defect_type": "unique.identical",
+      "evidence": "As a user, I want to choose a flexible pick up time, so that I can more conveniently use the website."
+    },
+    {
+      "story_id": 15,
+      "defect_type": "minimal.punctuation",
+      "evidence": "so that I can create my own profile."
+    },
+    {
+      "story_id": 20,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "access the site and do all the other stuffs on all of my electronic devices"
+    },
+    {
+      "story_id": 20,
+      "defect_type": "minimal.punctuation",
+      "evidence": "do all the other stuffs on all of my electronic devices"
+    },
+    {
+      "story_id": 26,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "access an API from the website, so that I can integrate it and implement certain features"
+    },
+    {
+      "story_id": 31,
+      "defect_type": "well_formed.no_role",
+      "evidence": "As a company, I want to have a website that is easy to use, so that I can upload or delete stuff step by step."
+    },
+    {
+      "story_id": 31,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "upload or delete stuff step by step"
+    },
+    {
+      "story_id": 38,
+      "defect_type": "unique.identical",
+      "evidence": "As an admin, I want to add recycling center information, so that I can keep the database up-to-date over time."
+    },
+    {
+      "story_id": 45,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "browse through the list of facolities and see which ones are environment-friendly"
+    },
+    {
+      "story_id": 46,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "update my information and the type of material I accept"
+    },
+    {
+      "story_id": 47,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "adjust my hours and/or upgrade equipment and capacity"
+    }
+  ],
+  "summary": {
+    "total_stories": 48,
+    "total_defects": 17,
+    "defect_types_count": {
+      "atomic.conjunctions": 8,
+      "minimal.indicator_repetition": 1,
+      "well_formed.no_means": 3,
+      "unique.identical": 2,
+      "minimal.punctuation": 2,
+      "well_formed.no_role": 1
+    }
+  }
+}

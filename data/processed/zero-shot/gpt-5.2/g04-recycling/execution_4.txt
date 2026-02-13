@@ -1,0 +1,52 @@
+{
+  "defects": [
+    {
+      "story_id": 6,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "select different types of recyclable waste, so I have and"
+    },
+    {
+      "story_id": 12,
+      "defect_type": "unique.identical",
+      "evidence": "I want to choose a flexible pick up time"
+    },
+    {
+      "story_id": 16,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "add or remove recycling facilities' information"
+    },
+    {
+      "story_id": 18,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "check transaction history and keep a record of it"
+    },
+    {
+      "story_id": 31,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "upload or delete stuff step by step"
+    },
+    {
+      "story_id": 37,
+      "defect_type": "unique.identical",
+      "evidence": "I want to add recycling center information"
+    },
+    {
+      "story_id": 41,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "view in real-time how many users have visited"
+    },
+    {
+      "story_id": 44,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "a dashboard that shows usage stats and locations"
+    }
+  ],
+  "summary": {
+    "total_stories": 48,
+    "total_defects": 8,
+    "defect_types_count": {
+      "atomic.conjunctions": 6,
+      "unique.identical": 2
+    }
+  }
+}

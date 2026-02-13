@@ -1,0 +1,76 @@
+{
+  "defects": [
+    {
+      "story_id": 1,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "a name and an optional description"
+    },
+    {
+      "story_id": 6,
+      "defect_type": "minimal.indicator_repetition",
+      "evidence": "so that so that"
+    },
+    {
+      "story_id": 21,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "a password and a username"
+    },
+    {
+      "story_id": 22,
+      "defect_type": "uniform.uniform",
+      "evidence": "account name and password"
+    },
+    {
+      "story_id": 28,
+      "defect_type": "minimal.brackets",
+      "evidence": "{0, 1/2, 1, 2, 3, 5, 8, etc.}"
+    },
+    {
+      "story_id": 28,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "or {0, 1, 2, 4, 8, 16, 32, etc.}"
+    },
+    {
+      "story_id": 38,
+      "defect_type": "well_formed.no_means",
+      "evidence": "I want to be able start"
+    },
+    {
+      "story_id": 42,
+      "defect_type": "unique.identical",
+      "evidence": "I want to change my estimate"
+    },
+    {
+      "story_id": 42,
+      "defect_type": "uniform.uniform",
+      "evidence": "change my estimate"
+    },
+    {
+      "story_id": 48,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "Internet Explorer 6 and 7"
+    },
+    {
+      "story_id": 48,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "Firefox 1.5 and 2"
+    },
+    {
+      "story_id": 56,
+      "defect_type": "uniform.uniform",
+      "evidence": "As a Mike"
+    }
+  ],
+  "summary": {
+    "total_stories": 56,
+    "total_defects": 12,
+    "defect_types_count": {
+      "atomic.conjunctions": 5,
+      "minimal.indicator_repetition": 1,
+      "uniform.uniform": 3,
+      "minimal.brackets": 1,
+      "well_formed.no_means": 1,
+      "unique.identical": 1
+    }
+  }
+}

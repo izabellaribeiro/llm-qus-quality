@@ -1,0 +1,165 @@
+{
+  "defects": [
+    {
+      "story_id": 1,
+      "defect_type": "minimal.indicator_repetition",
+      "evidence": "so that it takes me to a new tab"
+    },
+    {
+      "story_id": 6,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "so I have and get a list of facilities that accept each type and their opening hours"
+    },
+    {
+      "story_id": 6,
+      "defect_type": "minimal.indicator_repetition",
+      "evidence": "so I have and get a list"
+    },
+    {
+      "story_id": 12,
+      "defect_type": "unique.identical",
+      "evidence": "I want to choose a flexible pick up time"
+    },
+    {
+      "story_id": 15,
+      "defect_type": "uniform.uniform",
+      "evidence": "I want to be able to create an acocunt"
+    },
+    {
+      "story_id": 20,
+      "defect_type": "minimal.indicator_repetition",
+      "evidence": "and do all the other stuffs on all of my electronic devices"
+    },
+    {
+      "story_id": 20,
+      "defect_type": "uniform.uniform",
+      "evidence": "do all the other stuffs"
+    },
+    {
+      "story_id": 26,
+      "defect_type": "minimal.indicator_repetition",
+      "evidence": "so that I can integrate it and implement certain features"
+    },
+    {
+      "story_id": 30,
+      "defect_type": "well_formed.no_role",
+      "evidence": "As a company, I want to have a website"
+    },
+    {
+      "story_id": 30,
+      "defect_type": "minimal.indicator_repetition",
+      "evidence": "so that I can upload or delete stuff step by step"
+    },
+    {
+      "story_id": 30,
+      "defect_type": "uniform.uniform",
+      "evidence": "upload or delete stuff"
+    },
+    {
+      "story_id": 32,
+      "defect_type": "minimal.indicator_repetition",
+      "evidence": "so that I can easily create a bill statement"
+    },
+    {
+      "story_id": 33,
+      "defect_type": "minimal.indicator_repetition",
+      "evidence": "so that I can easily design my website"
+    },
+    {
+      "story_id": 34,
+      "defect_type": "minimal.indicator_repetition",
+      "evidence": "so that I can develop an awesome and beautiful features website"
+    },
+    {
+      "story_id": 34,
+      "defect_type": "uniform.uniform",
+      "evidence": "an awesome and beautiful features website"
+    },
+    {
+      "story_id": 38,
+      "defect_type": "minimal.indicator_repetition",
+      "evidence": "so that I can give feedback or ask for help"
+    },
+    {
+      "story_id": 40,
+      "defect_type": "minimal.indicator_repetition",
+      "evidence": "so that I can fix or review any issues"
+    },
+    {
+      "story_id": 41,
+      "defect_type": "minimal.indicator_repetition",
+      "evidence": "so that I can increase information accuracy"
+    },
+    {
+      "story_id": 42,
+      "defect_type": "minimal.indicator_repetition",
+      "evidence": "so that I can provide the latest information"
+    },
+    {
+      "story_id": 43,
+      "defect_type": "minimal.indicator_repetition",
+      "evidence": "so that I can view in real-time how many users"
+    },
+    {
+      "story_id": 44,
+      "defect_type": "minimal.indicator_repetition",
+      "evidence": "so that I can answer any questions"
+    },
+    {
+      "story_id": 45,
+      "defect_type": "minimal.indicator_repetition",
+      "evidence": "so that I can identify the neighbourhoods with the largest number of drop-offs and to try getting more facilities involved"
+    },
+    {
+      "story_id": 46,
+      "defect_type": "minimal.indicator_repetition",
+      "evidence": "so that I can keep them updated about features"
+    },
+    {
+      "story_id": 47,
+      "defect_type": "uniform.uniform",
+      "evidence": "I want to be able to browse through the list of facolities"
+    },
+    {
+      "story_id": 48,
+      "defect_type": "uniform.uniform",
+      "evidence": "As a recyclingfacility representative"
+    },
+    {
+      "story_id": 48,
+      "defect_type": "minimal.indicator_repetition",
+      "evidence": "so that I can avoid any miscommunication with users"
+    },
+    {
+      "story_id": 49,
+      "defect_type": "uniform.uniform",
+      "evidence": "As a recyclingfacility representative"
+    },
+    {
+      "story_id": 49,
+      "defect_type": "minimal.indicator_repetition",
+      "evidence": "so that I can adjust my hours and/or upgrade equipment and capacity in order to be able to accomodate larger amounts of recyclable materials"
+    },
+    {
+      "story_id": 49,
+      "defect_type": "uniform.uniform",
+      "evidence": "in order to be able to accomodate"
+    },
+    {
+      "story_id": 50,
+      "defect_type": "uniform.uniform",
+      "evidence": "As a recyclingfacility, I want to be able to communicate"
+    }
+  ],
+  "summary": {
+    "total_stories": 50,
+    "total_defects": 30,
+    "defect_types_count": {
+      "atomic.conjunctions": 1,
+      "minimal.indicator_repetition": 19,
+      "unique.identical": 1,
+      "uniform.uniform": 8,
+      "well_formed.no_role": 1
+    }
+  }
+}

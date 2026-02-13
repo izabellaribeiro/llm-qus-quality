@@ -1,0 +1,93 @@
+{
+  "defects": [
+    {
+      "story_id": 7,
+      "defect_type": "minimal.indicator_repetition",
+      "evidence": "so that, so that"
+    },
+    {
+      "story_id": 8,
+      "defect_type": "minimal.indicator_repetition",
+      "evidence": "so that so they"
+    },
+    {
+      "story_id": 9,
+      "defect_type": "minimal.indicator_repetition",
+      "evidence": "want to must"
+    },
+    {
+      "story_id": 10,
+      "defect_type": "minimal.indicator_repetition",
+      "evidence": "so that so we"
+    },
+    {
+      "story_id": 11,
+      "defect_type": "minimal.punctuation",
+      "evidence": "\"my schedule\""
+    },
+    {
+      "story_id": 14,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "shown and can be filtered"
+    },
+    {
+      "story_id": 15,
+      "defect_type": "minimal.punctuation",
+      "evidence": "shown: Logo, title,"
+    },
+    {
+      "story_id": 16,
+      "defect_type": "minimal.punctuation",
+      "evidence": "information: day and time"
+    },
+    {
+      "story_id": 16,
+      "defect_type": "minimal.indicator_repetition",
+      "evidence": "on on one"
+    },
+    {
+      "story_id": 17,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "offerings and promote call"
+    },
+    {
+      "story_id": 23,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "as and pay for"
+    },
+    {
+      "story_id": 24,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "create and maintain"
+    },
+    {
+      "story_id": 30,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "information and have my"
+    },
+    {
+      "story_id": 51,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "sponsor and contact"
+    },
+    {
+      "story_id": 53,
+      "defect_type": "minimal.punctuation",
+      "evidence": "gig!."
+    },
+    {
+      "story_id": 55,
+      "defect_type": "minimal.punctuation",
+      "evidence": "go!."
+    }
+  ],
+  "summary": {
+    "total_stories": 69,
+    "total_defects": 16,
+    "defect_types_count": {
+      "minimal.indicator_repetition": 5,
+      "minimal.punctuation": 5,
+      "atomic.conjunctions": 6
+    }
+  }
+}

@@ -1,0 +1,129 @@
+{
+  "defects": [
+    {
+      "story_id": 1,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "properties, County services, processes and other general information"
+    },
+    {
+      "story_id": 2,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "research requirements and to select a service"
+    },
+    {
+      "story_id": 8,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "service levels, fees, plan review, permit, or inspection results"
+    },
+    {
+      "story_id": 12,
+      "defect_type": "well_formed.no_means",
+      "evidence": "so that I can review the for compliance"
+    },
+    {
+      "story_id": 16,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "compliance with and satisfaction of the proffer"
+    },
+    {
+      "story_id": 21,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "record work in process, outcome, and location-based information"
+    },
+    {
+      "story_id": 22,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "access, analyze and/or export the needed information"
+    },
+    {
+      "story_id": 25,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "capture my response to the request in the system and also send a communication"
+    },
+    {
+      "story_id": 26,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "eligible and in compliance with the Zoning Ordinance"
+    },
+    {
+      "story_id": 34,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "approve, or fail or deny the plans and record any conditions, clearances, or corrections"
+    },
+    {
+      "story_id": 35,
+      "defect_type": "well_formed.no_means",
+      "evidence": "so that I can review revised plans."
+    },
+    {
+      "story_id": 37,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "completed, results have been sent to the Applicant and any downstream steps are initiated"
+    },
+    {
+      "story_id": 39,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "track and manage bonds throughout the lifecycle of the project until release"
+    },
+    {
+      "story_id": 40,
+      "defect_type": "unique.identical",
+      "evidence": "As an Applicant, I want to Complete Building Development Project, so that I can receive any posted bond and/or obtain occupancy."
+    },
+    {
+      "story_id": 41,
+      "defect_type": "unique.identical",
+      "evidence": "As an Applicant, I want to Complete Building Development Project, so that I can receive any posted bond and/or obtain occupancy."
+    },
+    {
+      "story_id": 46,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "validate Customer compliance with code and regulations and provide results"
+    },
+    {
+      "story_id": 49,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "all associated current and historic owners, permits, and applications"
+    },
+    {
+      "story_id": 50,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "the most current data and appropriate standards"
+    },
+    {
+      "story_id": 51,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "create a custom query/report outside of the common querying/reporting functionality"
+    },
+    {
+      "story_id": 53,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "update the transactional Parcel Pin to reference the GIS layer where the Split or Merged Parcel Pin exists"
+    },
+    {
+      "story_id": 54,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "send the Notice Of Violation document to the property owner and log information"
+    },
+    {
+      "story_id": 20,
+      "defect_type": "uniform.uniform",
+      "evidence": "As a staff member, I want to denote an application with a Final Action status. So that I can finish it."
+    },
+    {
+      "story_id": 48,
+      "defect_type": "uniform.uniform",
+      "evidence": "As a l Staff member, I want to search for Property information, so that I can obtain all associated current and historic owners, permits, and applications."
+    }
+  ],
+  "summary": {
+    "total_stories": 54,
+    "total_defects": 23,
+    "defect_types_count": {
+      "atomic.conjunctions": 15,
+      "well_formed.no_means": 2,
+      "unique.identical": 2,
+      "uniform.uniform": 2
+    }
+  }
+}

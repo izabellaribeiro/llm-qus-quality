@@ -1,0 +1,79 @@
+{
+  "defects": [
+    {
+      "story_id": 4,
+      "defect_type": "minimal.punctuation",
+      "evidence": "does this include ___"
+    },
+    {
+      "story_id": 5,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "estimated or re-estimated"
+    },
+    {
+      "story_id": 6,
+      "defect_type": "minimal.indicator_repetition",
+      "evidence": "so that so that"
+    },
+    {
+      "story_id": 11,
+      "defect_type": "minimal.punctuation",
+      "evidence": "\"estimate\""
+    },
+    {
+      "story_id": 15,
+      "defect_type": "minimal.punctuation",
+      "evidence": "copy/paste"
+    },
+    {
+      "story_id": 27,
+      "defect_type": "minimal.brackets",
+      "evidence": "{0, 1/2, 1, 2, 3, 5, 8, etc.}"
+    },
+    {
+      "story_id": 27,
+      "defect_type": "minimal.punctuation",
+      "evidence": "{0, 1/2, 1, 2, 3, 5, 8, etc.}"
+    },
+    {
+      "story_id": 27,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "estimate with {0, 1/2, 1, 2, 3, 5, 8, etc.} or {0, 1,"
+    },
+    {
+      "story_id": 34,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "selects a card and all are shown"
+    },
+    {
+      "story_id": 43,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "access the site and view it"
+    },
+    {
+      "story_id": 46,
+      "defect_type": "minimal.punctuation",
+      "evidence": "6 and 7, Firefox 1.5 and 2, and Safari 2"
+    },
+    {
+      "story_id": 46,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "Explorer 6 and 7, Firefox 1.5 and 2"
+    },
+    {
+      "story_id": 52,
+      "defect_type": "minimal.punctuation",
+      "evidence": "\"estimator A\""
+    }
+  ],
+  "summary": {
+    "total_stories": 53,
+    "total_defects": 13,
+    "defect_types_count": {
+      "minimal.punctuation": 6,
+      "atomic.conjunctions": 5,
+      "minimal.indicator_repetition": 1,
+      "minimal.brackets": 1
+    }
+  }
+}

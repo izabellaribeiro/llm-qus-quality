@@ -1,0 +1,53 @@
+{
+  "defects": [
+    {
+      "story_id": 5,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "the training coordinators don't have to and links"
+    },
+    {
+      "story_id": 7,
+      "defect_type": "minimal.indicator_repetition",
+      "evidence": "so that, so that we can see"
+    },
+    {
+      "story_id": 8,
+      "defect_type": "minimal.indicator_repetition",
+      "evidence": "so that so they can be considered"
+    },
+    {
+      "story_id": 10,
+      "defect_type": "minimal.indicator_repetition",
+      "evidence": "so that so we don't loose"
+    },
+    {
+      "story_id": 15,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "so that I can choose the right class, AND"
+    },
+    {
+      "story_id": 15,
+      "defect_type": "minimal.punctuation",
+      "evidence": "The URL path should be SEO friendly"
+    },
+    {
+      "story_id": 16,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "so that I can shop for training all with one page AND"
+    },
+    {
+      "story_id": 41,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "register for the event, and get day-of knowledge"
+    }
+  ],
+  "summary": {
+    "total_stories": 59,
+    "total_defects": 8,
+    "defect_types_count": {
+      "atomic.conjunctions": 4,
+      "minimal.indicator_repetition": 3,
+      "minimal.punctuation": 1
+    }
+  }
+}

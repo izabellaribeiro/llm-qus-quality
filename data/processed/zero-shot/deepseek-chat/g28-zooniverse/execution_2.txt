@@ -1,0 +1,103 @@
+{
+  "defects": [
+    {
+      "story_id": 1,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "search and discover music using content identification or fingerprinting"
+    },
+    {
+      "story_id": 2,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "search and discover music based on my profile"
+    },
+    {
+      "story_id": 3,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "search and discover music based on other users similar to myself"
+    },
+    {
+      "story_id": 4,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "search and discover music or ringback tones similar to a given music video"
+    },
+    {
+      "story_id": 5,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "search and discover music by exploiting enriched metadata and image tags"
+    },
+    {
+      "story_id": 19,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "see, validate and edit segmentation of videos"
+    },
+    {
+      "story_id": 27,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "interesting or appealing or complex a picture"
+    },
+    {
+      "story_id": 28,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "annotations and information from Talk comments"
+    },
+    {
+      "story_id": 39,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "areas of flooding, damage, temporary shelters, blocked roads etc"
+    },
+    {
+      "story_id": 40,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "probability/weight of a volunteer’s classification"
+    },
+    {
+      "story_id": 41,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "artefacts such as bright stars and camera read errors"
+    },
+    {
+      "story_id": 42,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "moving and transient objects in the images"
+    },
+    {
+      "story_id": 43,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "background noise and distracting sounds from the audio files"
+    },
+    {
+      "story_id": 44,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "whale calls that are similar"
+    },
+    {
+      "story_id": 48,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "text, an image, or a video"
+    },
+    {
+      "story_id": 50,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "text, an image, or a video"
+    },
+    {
+      "story_id": 51,
+      "defect_type": "minimal.punctuation",
+      "evidence": "As a Zooniverse admin,I want to know which piece"
+    },
+    {
+      "story_id": 51,
+      "defect_type": "minimal.brackets",
+      "evidence": "As a Zooniverse admin,I want to know which piece"
+    }
+  ],
+  "summary": {
+    "total_stories": 56,
+    "total_defects": 18,
+    "defect_types_count": {
+      "atomic.conjunctions": 16,
+      "minimal.punctuation": 1,
+      "minimal.brackets": 1
+    }
+  }
+}

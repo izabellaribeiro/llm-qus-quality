@@ -1,0 +1,205 @@
+{
+  "defects": [
+    {
+      "story_id": 1,
+      "defect_type": "uniform.uniform",
+      "evidence": "As a user, I want to click on the address, so that it takes me to a new tab with Google Maps."
+    },
+    {
+      "story_id": 5,
+      "defect_type": "uniform.uniform",
+      "evidence": "As a user, I want to have a flexible pick up time, so that I can more conveniently use the website."
+    },
+    {
+      "story_id": 6,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "so I have and get a list of facilities that accept each type and their opening hours"
+    },
+    {
+      "story_id": 6,
+      "defect_type": "minimal.indicator_repetition",
+      "evidence": "so I have and get a list"
+    },
+    {
+      "story_id": 9,
+      "defect_type": "well_formed.no_means",
+      "evidence": "As a user, I want to be able to view a map display of the public recycling bins around my area."
+    },
+    {
+      "story_id": 10,
+      "defect_type": "well_formed.no_means",
+      "evidence": "As a user, I want to be able to view a map display of the special waste drop off sites around my area."
+    },
+    {
+      "story_id": 11,
+      "defect_type": "well_formed.no_means",
+      "evidence": "As a user, I want to be able to view the safe disposal events currently being organised around my area."
+    },
+    {
+      "story_id": 12,
+      "defect_type": "unique.identical",
+      "evidence": "As a user, I want to choose a flexible pick up time, so that I can more conveniently use the website."
+    },
+    {
+      "story_id": 15,
+      "defect_type": "uniform.uniform",
+      "evidence": "As a user, I want to get feedback when I enter an invalid zip code."
+    },
+    {
+      "story_id": 16,
+      "defect_type": "uniform.uniform",
+      "evidence": "As an admin, I want to be able to add or remove recycling facilities' information, so that users get the most recent information."
+    },
+    {
+      "story_id": 20,
+      "defect_type": "uniform.uniform",
+      "evidence": "As a user, I want to have a great UI and UX from the sites, so that I have a pleasant experience when navigating through them."
+    },
+    {
+      "story_id": 21,
+      "defect_type": "uniform.uniform",
+      "evidence": "As a user, I want to be able to access the site and do all the other stuffs on all of my electronic devices."
+    },
+    {
+      "story_id": 25,
+      "defect_type": "uniform.uniform",
+      "evidence": "As an executive, I want to have full access to data related to my company, so that I can have a sense of my company's performance."
+    },
+    {
+      "story_id": 26,
+      "defect_type": "uniform.uniform",
+      "evidence": "As an employee, I want to access the route planning system during work, so that I can be guided through the neighbourhood."
+    },
+    {
+      "story_id": 27,
+      "defect_type": "uniform.uniform",
+      "evidence": "As an employee from the HR department, I want to have access to the full information of all employees working for this business."
+    },
+    {
+      "story_id": 28,
+      "defect_type": "uniform.uniform",
+      "evidence": "As a developer, I want to access an API from the website, so that I can integrate it and implement certain features in my own iOS application."
+    },
+    {
+      "story_id": 30,
+      "defect_type": "uniform.uniform",
+      "evidence": "As a user, I want to have my personal information kept securely in the database of the website, so that I will not suffer from identity theft or telephone harassment."
+    },
+    {
+      "story_id": 31,
+      "defect_type": "uniform.uniform",
+      "evidence": "As an admin, I want to handle all users' activities, so that I can manage more efficiently."
+    },
+    {
+      "story_id": 32,
+      "defect_type": "uniform.uniform",
+      "evidence": "As a company, I want to have a website that is easy to use, so that I can upload or delete stuff step by step."
+    },
+    {
+      "story_id": 33,
+      "defect_type": "uniform.uniform",
+      "evidence": "As an employee, I want to get quick notifications, so that I can process cases the first time."
+    },
+    {
+      "story_id": 34,
+      "defect_type": "uniform.uniform",
+      "evidence": "As a company accountant, I want to view all available activity fees online, so that I can easily create a bill statement."
+    },
+    {
+      "story_id": 35,
+      "defect_type": "uniform.uniform",
+      "evidence": "As a developer, I want to use bootstrap in the process of developing, so that I can easily design my website."
+    },
+    {
+      "story_id": 36,
+      "defect_type": "uniform.uniform",
+      "evidence": "As a developer, I want to attend some UI/UX lessons, so that I can develop an awesome and beautiful features website."
+    },
+    {
+      "story_id": 38,
+      "defect_type": "uniform.uniform",
+      "evidence": "As a user, I want to upload my week's schedule, so that I can get recommendations for recycling centers that best fit my availability."
+    },
+    {
+      "story_id": 39,
+      "defect_type": "uniform.uniform",
+      "evidence": "As a user, I want to link my email account to my profile, so that I can get a temporary password in case I forget my own one."
+    },
+    {
+      "story_id": 40,
+      "defect_type": "uniform.uniform",
+      "evidence": "As a user, I want to contact the administrators, so that I can give feedback or ask for help."
+    },
+    {
+      "story_id": 41,
+      "defect_type": "unique.identical",
+      "evidence": "As an admin, I want to add recycling center information, so that I can keep the database up-to-date over time."
+    },
+    {
+      "story_id": 42,
+      "defect_type": "uniform.uniform",
+      "evidence": "As an admin, I want to view user error logs, so that I can fix or review any issues that are being faced by users of the system."
+    },
+    {
+      "story_id": 43,
+      "defect_type": "uniform.uniform",
+      "evidence": "As an admin, I want to onboard recycling centers on the platform, so that I can increase information accuracy."
+    },
+    {
+      "story_id": 44,
+      "defect_type": "uniform.uniform",
+      "evidence": "As a superuser, I want to update the recycling center information, so that I can provide the latest information about the recycling center."
+    },
+    {
+      "story_id": 45,
+      "defect_type": "uniform.uniform",
+      "evidence": "As a superuser, I want to view users' stats, so that I can view in real-time how many users have visited my recycling center information and their recyclable waste."
+    },
+    {
+      "story_id": 46,
+      "defect_type": "uniform.uniform",
+      "evidence": "As a superuser, I want to reply to user questions, so that I can answer any questions about my recycling center."
+    },
+    {
+      "story_id": 47,
+      "defect_type": "uniform.uniform",
+      "evidence": "As an admin, I want to be able to have a dashboard that shows usage stats and locations, so that I can identify the neighbourhoods with the largest number of drop-offs and to try getting more facilities involved."
+    },
+    {
+      "story_id": 48,
+      "defect_type": "uniform.uniform",
+      "evidence": "As an admin, I want to be able to communicate directly with facilities, so that I can keep them updated about features we have on our website."
+    },
+    {
+      "story_id": 49,
+      "defect_type": "uniform.uniform",
+      "evidence": "As a user, I want to be able to browse through the list of facolities and see which ones are environment-friendly, so that I can know for sure my waste is not going to leave a negative ecological footprint."
+    },
+    {
+      "story_id": 50,
+      "defect_type": "uniform.uniform",
+      "evidence": "As a recyclingfacility representative, I want to be able to update my information and the type of material I accept, so that I can avoid any miscommunication with users."
+    },
+    {
+      "story_id": 51,
+      "defect_type": "uniform.uniform",
+      "evidence": "As a recyclingfacility representative, I want to have access to user stats and schedules, so that I can adjust my hours and/or upgrade equipment and capacity in order to be able to accomodate larger amounts of recyclable materials."
+    },
+    {
+      "story_id": 52,
+      "defect_type": "uniform.uniform",
+      "evidence": "As a recyclingfacility, I want to be able to communicate directly with the site admin and convey any issues or concerns I have, so that they fix them."
+    }
+  ],
+  "summary": {
+    "total_stories": 52,
+    "total_defects": 38,
+    "defect_types_count": {
+      "uniform.uniform": 34,
+      "atomic.conjunctions": 1,
+      "minimal.indicator_repetition": 1,
+      "well_formed.no_means": 3,
+      "unique.identical": 2
+    }
+  }
+}

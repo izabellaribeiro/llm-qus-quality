@@ -1,0 +1,114 @@
+{
+  "defects": [
+    {
+      "story_id": 7,
+      "defect_type": "minimal.indicator_repetition",
+      "evidence": "so that, so that we can see"
+    },
+    {
+      "story_id": 8,
+      "defect_type": "minimal.indicator_repetition",
+      "evidence": "so that so they can be considered"
+    },
+    {
+      "story_id": 9,
+      "defect_type": "uniform.uniform",
+      "evidence": "so that they can be accountable"
+    },
+    {
+      "story_id": 10,
+      "defect_type": "minimal.indicator_repetition",
+      "evidence": "so that so we don't loose"
+    },
+    {
+      "story_id": 11,
+      "defect_type": "uniform.uniform",
+      "evidence": "so that they can schedule their event experience"
+    },
+    {
+      "story_id": 12,
+      "defect_type": "uniform.uniform",
+      "evidence": "so that they can schedule their event experience"
+    },
+    {
+      "story_id": 13,
+      "defect_type": "minimal.punctuation",
+      "evidence": "Trainers can see all class attendance"
+    },
+    {
+      "story_id": 14,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "all trainee information is shown and can be filtered"
+    },
+    {
+      "story_id": 15,
+      "defect_type": "minimal.punctuation",
+      "evidence": "The following information must be shown: Logo"
+    },
+    {
+      "story_id": 16,
+      "defect_type": "minimal.punctuation",
+      "evidence": "day and time of training, title, short summary"
+    },
+    {
+      "story_id": 17,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "an intro section and a list of all training offerings"
+    },
+    {
+      "story_id": 19,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "where the coding lounge is and what time it is open"
+    },
+    {
+      "story_id": 23,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "identify myself as and pay for"
+    },
+    {
+      "story_id": 24,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "create and maintain venues"
+    },
+    {
+      "story_id": 27,
+      "defect_type": "uniform.uniform",
+      "evidence": "so that pay for my sponsorship"
+    },
+    {
+      "story_id": 30,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "Enter payment information and have my card charged"
+    },
+    {
+      "story_id": 34,
+      "defect_type": "uniform.uniform",
+      "evidence": "so that they will be listed"
+    },
+    {
+      "story_id": 51,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "learn about posting jobs as a sponsor and contact"
+    },
+    {
+      "story_id": 60,
+      "defect_type": "uniform.uniform",
+      "evidence": "so that know that my session went through ok"
+    },
+    {
+      "story_id": 62,
+      "defect_type": "uniform.uniform",
+      "evidence": "so that I submit a session"
+    }
+  ],
+  "summary": {
+    "total_stories": 69,
+    "total_defects": 20,
+    "defect_types_count": {
+      "minimal.indicator_repetition": 3,
+      "uniform.uniform": 7,
+      "minimal.punctuation": 3,
+      "atomic.conjunctions": 7
+    }
+  }
+}

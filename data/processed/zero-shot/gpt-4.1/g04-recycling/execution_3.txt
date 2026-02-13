@@ -1,0 +1,43 @@
+{
+  "defects": [
+    {
+      "story_id": 6,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "select different types of recyclable waste, so I have and get a list"
+    },
+    {
+      "story_id": 11,
+      "defect_type": "minimal.indicator_repetition",
+      "evidence": "view the safe disposal events currently being organised around my area"
+    },
+    {
+      "story_id": 12,
+      "defect_type": "unique.identical",
+      "evidence": "choose a flexible pick up time, so that I can more conveniently"
+    },
+    {
+      "story_id": 32,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "upload or delete stuff step by step"
+    },
+    {
+      "story_id": 38,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "update my information and the type of material I accept"
+    },
+    {
+      "story_id": 40,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "adjust my hours and/or upgrade equipment and capacity"
+    }
+  ],
+  "summary": {
+    "total_stories": 46,
+    "total_defects": 6,
+    "defect_types_count": {
+      "atomic.conjunctions": 4,
+      "minimal.indicator_repetition": 1,
+      "unique.identical": 1
+    }
+  }
+}

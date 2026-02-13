@@ -1,0 +1,84 @@
+{
+  "defects": [
+    {
+      "story_id": 6,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "select different types of recyclable waste, so I have and get"
+    },
+    {
+      "story_id": 6,
+      "defect_type": "minimal.indicator_repetition",
+      "evidence": "so I have and get a list"
+    },
+    {
+      "story_id": 12,
+      "defect_type": "unique.identical",
+      "evidence": "choose a flexible pick up time"
+    },
+    {
+      "story_id": 15,
+      "defect_type": "uniform.uniform",
+      "evidence": "create an acocunt"
+    },
+    {
+      "story_id": 16,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "add or remove recycling facilities' information"
+    },
+    {
+      "story_id": 18,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "check transaction history and keep a record of it"
+    },
+    {
+      "story_id": 29,
+      "defect_type": "uniform.uniform",
+      "evidence": "receive tempting rewards"
+    },
+    {
+      "story_id": 31,
+      "defect_type": "uniform.uniform",
+      "evidence": "handle all users' activities"
+    },
+    {
+      "story_id": 32,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "upload or delete stuff"
+    },
+    {
+      "story_id": 34,
+      "defect_type": "uniform.uniform",
+      "evidence": "use bootstrap in the process of developing"
+    },
+    {
+      "story_id": 35,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "awesome and beautiful features website"
+    },
+    {
+      "story_id": 39,
+      "defect_type": "unique.identical",
+      "evidence": "add recycling center information"
+    },
+    {
+      "story_id": 45,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "shows usage stats and locations"
+    },
+    {
+      "story_id": 45,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "identify the neighbourhoods with the largest number of drop-offs and"
+    }
+  ],
+  "summary": {
+    "total_stories": 49,
+    "total_defects": 14,
+    "defect_types_count": {
+      "atomic.conjunctions": 6,
+      "minimal.indicator_repetition": 1,
+      "unique.identical": 2,
+      "uniform.uniform": 5
+    }
+  }
+}

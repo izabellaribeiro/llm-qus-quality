@@ -1,0 +1,174 @@
+{
+  "defects": [
+    {
+      "story_id": 2,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "to research requirements and to select a service"
+    },
+    {
+      "story_id": 5,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "my information, plans and/or documents"
+    },
+    {
+      "story_id": 8,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "service levels, fees, plan review, permit, or inspection results"
+    },
+    {
+      "story_id": 11,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "share information with other Staff collaborating"
+    },
+    {
+      "story_id": 12,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "subsequently approved or denied"
+    },
+    {
+      "story_id": 15,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "satisfy communication and records responsibilities"
+    },
+    {
+      "story_id": 20,
+      "defect_type": "uniform.uniform",
+      "evidence": "As a staff member,"
+    },
+    {
+      "story_id": 21,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "Conduct and Track Plan Amendments and Planning Studies"
+    },
+    {
+      "story_id": 22,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "access, analyze and/or export"
+    },
+    {
+      "story_id": 25,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "approve/denial of the application"
+    },
+    {
+      "story_id": 26,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "capture my response to the request and also send"
+    },
+    {
+      "story_id": 28,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "publish and distribute the report"
+    },
+    {
+      "story_id": 31,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "track hearing-related activities and due dates"
+    },
+    {
+      "story_id": 34,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "all pre-hearing requirements are satisfied and staff"
+    },
+    {
+      "story_id": 38,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "monitor and effectively adjust workload"
+    },
+    {
+      "story_id": 40,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "record the outcome, so that I can listen"
+    },
+    {
+      "story_id": 41,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "approve, or fail or deny"
+    },
+    {
+      "story_id": 41,
+      "defect_type": "minimal.punctuation",
+      "evidence": "approve, or fail or deny"
+    },
+    {
+      "story_id": 43,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "review the request and if approved"
+    },
+    {
+      "story_id": 44,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "completed, results have been sent and any downstream"
+    },
+    {
+      "story_id": 46,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "track and manage bonds throughout the lifecycle"
+    },
+    {
+      "story_id": 47,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "receive any posted bond and/or obtain occupancy"
+    },
+    {
+      "story_id": 48,
+      "defect_type": "unique.identical",
+      "evidence": "As an Applicant, I want to Complete Building Development Project,"
+    },
+    {
+      "story_id": 52,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "schedule and assign the inspection"
+    },
+    {
+      "story_id": 56,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "validate Customer compliance with code and regulations"
+    },
+    {
+      "story_id": 56,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "provide results of the inspection to the Customer"
+    },
+    {
+      "story_id": 58,
+      "defect_type": "uniform.uniform",
+      "evidence": "As a l Staff member,"
+    },
+    {
+      "story_id": 58,
+      "defect_type": "uniform.uniform",
+      "evidence": "search for Property information"
+    },
+    {
+      "story_id": 59,
+      "defect_type": "uniform.uniform",
+      "evidence": "I need to be notified"
+    },
+    {
+      "story_id": 62,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "child parcel and address"
+    },
+    {
+      "story_id": 64,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "Send or Post Citations and Fines"
+    },
+    {
+      "story_id": 64,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "send the Notice Of Violation document and log information"
+    }
+  ],
+  "summary": {
+    "total_stories": 64,
+    "total_defects": 33,
+    "defect_types_count": {
+      "atomic.conjunctions": 28,
+      "uniform.uniform": 4,
+      "unique.identical": 1,
+      "minimal.punctuation": 1
+    }
+  }
+}

@@ -1,0 +1,165 @@
+{
+  "defects": [
+    {
+      "story_id": 2,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "research requirements and to select a service"
+    },
+    {
+      "story_id": 3,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "receive a response to a request for a meeting or information"
+    },
+    {
+      "story_id": 8,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "information related to service levels, fees, plan review, permit, or inspection results"
+    },
+    {
+      "story_id": 12,
+      "defect_type": "well_formed.no_means",
+      "evidence": "so that I can review the for compliance"
+    },
+    {
+      "story_id": 16,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "compliance with and satisfaction of the proffer"
+    },
+    {
+      "story_id": 21,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "record work in process, outcome, and location-based information"
+    },
+    {
+      "story_id": 24,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "capture my response to the request in the system and also send a communication"
+    },
+    {
+      "story_id": 26,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "publish and distribute the report"
+    },
+    {
+      "story_id": 30,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "ensure all pre-hearing requirements are satisfied and staff and Applicant are ready"
+    },
+    {
+      "story_id": 35,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "monitor and effectively adjust workload as necessary and ensure service levels are met"
+    },
+    {
+      "story_id": 37,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "successfully Conduct a Plan Review Meeting with the Applicant and record the outcome"
+    },
+    {
+      "story_id": 38,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "approve, or fail or deny the plans and record any conditions, clearances, or corrections"
+    },
+    {
+      "story_id": 39,
+      "defect_type": "well_formed.no_means",
+      "evidence": "so that I can review revised plans."
+    },
+    {
+      "story_id": 40,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "review the request and if approved, associate it with the appropriate project"
+    },
+    {
+      "story_id": 41,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "ensure all plan review tasks are completed, results have been sent to the Applicant and any downstream steps are initiated"
+    },
+    {
+      "story_id": 46,
+      "defect_type": "unique.identical",
+      "evidence": "As an Applicant, I want to Complete Building Development Project, so that I can receive any posted bond and/or obtain occupancy."
+    },
+    {
+      "story_id": 47,
+      "defect_type": "unique.identical",
+      "evidence": "As an Applicant, I want to Complete Building Development Project, so that I can receive any posted bond and/or obtain occupancy."
+    },
+    {
+      "story_id": 48,
+      "defect_type": "uniform.uniform",
+      "evidence": "As a Customer, I want to Request Inspection"
+    },
+    {
+      "story_id": 49,
+      "defect_type": "uniform.uniform",
+      "evidence": "As an Inspection Staff member, I want to Create an Inspection"
+    },
+    {
+      "story_id": 50,
+      "defect_type": "uniform.uniform",
+      "evidence": "As an Inspection Staff Supervisor, I want to Assign Inspections"
+    },
+    {
+      "story_id": 51,
+      "defect_type": "uniform.uniform",
+      "evidence": "As an Inspection Supervisor, I want to Manage Inspector Workload"
+    },
+    {
+      "story_id": 52,
+      "defect_type": "uniform.uniform",
+      "evidence": "As an Inspector, I want to Conduct Inspections"
+    },
+    {
+      "story_id": 53,
+      "defect_type": "uniform.uniform",
+      "evidence": "As an Enforcement Staff member, I want to Issue a Notice of Violation"
+    },
+    {
+      "story_id": 54,
+      "defect_type": "uniform.uniform",
+      "evidence": "As a l Staff member, I want to search for Property information"
+    },
+    {
+      "story_id": 55,
+      "defect_type": "uniform.uniform",
+      "evidence": "As a Staff member, I need to be notified when Geospatial attributes change"
+    },
+    {
+      "story_id": 56,
+      "defect_type": "uniform.uniform",
+      "evidence": "As a County Staff Member, I want to create a custom query/report outside of the common querying/reporting functionality"
+    },
+    {
+      "story_id": 57,
+      "defect_type": "uniform.uniform",
+      "evidence": "As a Staff member, I want to create each condo unit"
+    },
+    {
+      "story_id": 58,
+      "defect_type": "uniform.uniform",
+      "evidence": "As a Technical Staff member, I want to update the GIS Property Management"
+    },
+    {
+      "story_id": 59,
+      "defect_type": "uniform.uniform",
+      "evidence": "As a Staff member, I want to Send or Post Citations and Fines"
+    },
+    {
+      "story_id": 54,
+      "defect_type": "well_formed.no_role",
+      "evidence": "As a l Staff member"
+    }
+  ],
+  "summary": {
+    "total_stories": 59,
+    "total_defects": 30,
+    "defect_types_count": {
+      "atomic.conjunctions": 11,
+      "well_formed.no_means": 2,
+      "unique.identical": 2,
+      "uniform.uniform": 14,
+      "well_formed.no_role": 1
+    }
+  }
+}

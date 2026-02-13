@@ -1,0 +1,114 @@
+{
+  "defects": [
+    {
+      "story_id": 3,
+      "defect_type": "uniform.uniform",
+      "evidence": "so that It is easier to use."
+    },
+    {
+      "story_id": 7,
+      "defect_type": "minimal.indicator_repetition",
+      "evidence": "so that, so that we can see"
+    },
+    {
+      "story_id": 8,
+      "defect_type": "minimal.indicator_repetition",
+      "evidence": "so that so they can be considered"
+    },
+    {
+      "story_id": 10,
+      "defect_type": "minimal.indicator_repetition",
+      "evidence": "so that so we don't loose money"
+    },
+    {
+      "story_id": 13,
+      "defect_type": "minimal.punctuation",
+      "evidence": "Trainers can see all class attendance at first because"
+    },
+    {
+      "story_id": 14,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "is shown and can be filtered"
+    },
+    {
+      "story_id": 15,
+      "defect_type": "minimal.punctuation",
+      "evidence": "The following information must be shown:"
+    },
+    {
+      "story_id": 16,
+      "defect_type": "minimal.punctuation",
+      "evidence": "for the following information: day and time"
+    },
+    {
+      "story_id": 17,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "and a list of all training offerings and promote"
+    },
+    {
+      "story_id": 19,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "where the coding lounge is and what time"
+    },
+    {
+      "story_id": 22,
+      "defect_type": "uniform.uniform",
+      "evidence": "I want to See a list"
+    },
+    {
+      "story_id": 23,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "identify myself as and pay for"
+    },
+    {
+      "story_id": 24,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "create and maintain venues"
+    },
+    {
+      "story_id": 27,
+      "defect_type": "uniform.uniform",
+      "evidence": "I want to See a payment page"
+    },
+    {
+      "story_id": 28,
+      "defect_type": "uniform.uniform",
+      "evidence": "so that They will be featured"
+    },
+    {
+      "story_id": 30,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "Enter payment information and have my card charged"
+    },
+    {
+      "story_id": 30,
+      "defect_type": "uniform.uniform",
+      "evidence": "I want to Enter payment information"
+    },
+    {
+      "story_id": 50,
+      "defect_type": "uniform.uniform",
+      "evidence": "I want to Link to my sponsorship"
+    },
+    {
+      "story_id": 51,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "posting jobs as a sponsor and contact"
+    },
+    {
+      "story_id": 66,
+      "defect_type": "uniform.uniform",
+      "evidence": "I want to Be offered several"
+    }
+  ],
+  "summary": {
+    "total_stories": 69,
+    "total_defects": 20,
+    "defect_types_count": {
+      "uniform.uniform": 7,
+      "minimal.indicator_repetition": 3,
+      "minimal.punctuation": 3,
+      "atomic.conjunctions": 7
+    }
+  }
+}

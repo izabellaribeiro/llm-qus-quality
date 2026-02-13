@@ -1,0 +1,99 @@
+{
+  "defects": [
+    {
+      "story_id": 6,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "so I have and get a list of facilities that accept each type and their opening hours"
+    },
+    {
+      "story_id": 6,
+      "defect_type": "minimal.indicator_repetition",
+      "evidence": "so I have and get a list of facilities that accept each type and their opening hours, so that I can find an optimal route and schedule."
+    },
+    {
+      "story_id": 12,
+      "defect_type": "unique.identical",
+      "evidence": "As a user, I want to choose a flexible pick up time, so that I can more conveniently use the website."
+    },
+    {
+      "story_id": 15,
+      "defect_type": "uniform.uniform",
+      "evidence": "As a user, I want to be able to create an acocunt, so that I can create my own profile."
+    },
+    {
+      "story_id": 20,
+      "defect_type": "uniform.uniform",
+      "evidence": "As a user, I want to be able to access the site and do all the other stuffs on all of my electronic devices."
+    },
+    {
+      "story_id": 25,
+      "defect_type": "uniform.uniform",
+      "evidence": "As an employee from the HR department, I want to have access to the full information of all employees working for this business."
+    },
+    {
+      "story_id": 31,
+      "defect_type": "uniform.uniform",
+      "evidence": "As a company, I want to have a website that is easy to use, so that I can upload or delete stuff step by step."
+    },
+    {
+      "story_id": 33,
+      "defect_type": "uniform.uniform",
+      "evidence": "As a company accountant, I want to view all available activity fees online, so that I can easily create a bill statement."
+    },
+    {
+      "story_id": 34,
+      "defect_type": "uniform.uniform",
+      "evidence": "As a developer, I want to use bootstrap in the process of developing, so that I can easily design my website."
+    },
+    {
+      "story_id": 35,
+      "defect_type": "uniform.uniform",
+      "evidence": "As a developer, I want to attend some UI/UX lessons, so that I can develop an awesome and beautiful features website."
+    },
+    {
+      "story_id": 44,
+      "defect_type": "uniform.uniform",
+      "evidence": "As a superuser, I want to update the recycling center information, so that I can provide the latest information about the recycling center."
+    },
+    {
+      "story_id": 45,
+      "defect_type": "uniform.uniform",
+      "evidence": "As a superuser, I want to view users' stats, so that I can view in real-time how many users have visited my recycling center information and their recyclable waste."
+    },
+    {
+      "story_id": 46,
+      "defect_type": "uniform.uniform",
+      "evidence": "As a superuser, I want to reply to user questions, so that I can answer any questions about my recycling center."
+    },
+    {
+      "story_id": 49,
+      "defect_type": "uniform.uniform",
+      "evidence": "As a user, I want to be able to browse through the list of facolities and see which ones are environment-friendly, so that I can know for sure my waste is not going to leave a negative ecological footprint."
+    },
+    {
+      "story_id": 50,
+      "defect_type": "uniform.uniform",
+      "evidence": "As a recyclingfacility representative, I want to be able to update my information and the type of material I accept, so that I can avoid any miscommunication with users."
+    },
+    {
+      "story_id": 51,
+      "defect_type": "uniform.uniform",
+      "evidence": "As a recyclingfacility representative, I want to have access to user stats and schedules, so that I can adjust my hours and/or upgrade equipment and capacity in order to be able to accomodate larger amounts of recyclable materials."
+    },
+    {
+      "story_id": 52,
+      "defect_type": "uniform.uniform",
+      "evidence": "As a recyclingfacility, I want to be able to communicate directly with the site admin and convey any issues or concerns I have, so that they fix them."
+    }
+  ],
+  "summary": {
+    "total_stories": 52,
+    "total_defects": 17,
+    "defect_types_count": {
+      "atomic.conjunctions": 1,
+      "minimal.indicator_repetition": 1,
+      "unique.identical": 1,
+      "uniform.uniform": 14
+    }
+  }
+}

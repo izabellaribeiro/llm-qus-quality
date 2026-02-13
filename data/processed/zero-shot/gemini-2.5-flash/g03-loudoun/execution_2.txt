@@ -1,0 +1,103 @@
+```json
+{
+  "defects": [
+    {
+      "story_id": 2,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "research requirements and to select"
+    },
+    {
+      "story_id": 8,
+      "defect_type": "minimal.punctuation",
+      "evidence": "such as information related to service levels, fees, plan review, permit, or inspection results."
+    },
+    {
+      "story_id": 20,
+      "defect_type": "minimal.punctuation",
+      "evidence": "So that I can finish it."
+    },
+    {
+      "story_id": 20,
+      "defect_type": "uniform.uniform",
+      "evidence": "staff member"
+    },
+    {
+      "story_id": 21,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "Conduct and Track Plan Amendments and Planning Studies"
+    },
+    {
+      "story_id": 21,
+      "defect_type": "minimal.brackets",
+      "evidence": "Plan(s)"
+    },
+    {
+      "story_id": 32,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "Prepare for and Support Hearing Execution"
+    },
+    {
+      "story_id": 38,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "successfully Conduct a Plan Review Meeting with the Applicant and record the outcome"
+    },
+    {
+      "story_id": 41,
+      "defect_type": "uniform.uniform",
+      "evidence": "Plan Review Staff Member"
+    },
+    {
+      "story_id": 42,
+      "defect_type": "minimal.punctuation",
+      "evidence": "such has a final review or payment for permit issuance."
+    },
+    {
+      "story_id": 46,
+      "defect_type": "unique.identical",
+      "evidence": "As an Applicant, I want to Complete Building Development Project"
+    },
+    {
+      "story_id": 50,
+      "defect_type": "uniform.uniform",
+      "evidence": "Inspection Supervisor"
+    },
+    {
+      "story_id": 53,
+      "defect_type": "well_formed.no_role",
+      "evidence": "As a l Staff member"
+    },
+    {
+      "story_id": 54,
+      "defect_type": "uniform.uniform",
+      "evidence": "I need to be notified"
+    },
+    {
+      "story_id": 55,
+      "defect_type": "minimal.brackets",
+      "evidence": "query/report"
+    },
+    {
+      "story_id": 55,
+      "defect_type": "uniform.uniform",
+      "evidence": "County Staff Member"
+    },
+    {
+      "story_id": 58,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "Send or Post Citations and Fines"
+    }
+  ],
+  "summary": {
+    "total_stories": 58,
+    "total_defects": 17,
+    "defect_types_count": {
+      "atomic.conjunctions": 5,
+      "minimal.punctuation": 3,
+      "uniform.uniform": 5,
+      "minimal.brackets": 2,
+      "unique.identical": 1,
+      "well_formed.no_role": 1
+    }
+  }
+}
+```

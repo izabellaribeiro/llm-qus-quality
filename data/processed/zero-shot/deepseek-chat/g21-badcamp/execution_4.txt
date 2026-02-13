@@ -1,0 +1,72 @@
+{
+  "defects": [
+    {
+      "story_id": 7,
+      "defect_type": "minimal.indicator_repetition",
+      "evidence": "so that, so that we can see if attendend, refunded, no show."
+    },
+    {
+      "story_id": 8,
+      "defect_type": "minimal.indicator_repetition",
+      "evidence": "so that so they can be considered for a class."
+    },
+    {
+      "story_id": 10,
+      "defect_type": "minimal.indicator_repetition",
+      "evidence": "so that so we don't loose money or spots."
+    },
+    {
+      "story_id": 13,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "Trainers can see all class attendance at first because there are so little trainers and they are trusted with privacy, so that the training coordinator doesn't have to do all the work to get login info for environment setup."
+    },
+    {
+      "story_id": 15,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "so that I can choose the right class, AND the trainer can tweet and promote their class."
+    },
+    {
+      "story_id": 16,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "so that I can shop for training all with one page AND find their class on on one page."
+    },
+    {
+      "story_id": 17,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "so that I can shop for training all with one page and we can have a call for trainings for selection."
+    },
+    {
+      "story_id": 28,
+      "defect_type": "minimal.indicator_repetition",
+      "evidence": "so that pay for my sponsorship."
+    },
+    {
+      "story_id": 29,
+      "defect_type": "minimal.indicator_repetition",
+      "evidence": "so that They will be featured on the sponsor detail page."
+    },
+    {
+      "story_id": 30,
+      "defect_type": "minimal.indicator_repetition",
+      "evidence": "so that I know where I can engage with this sponsor and where they are thought leaders."
+    },
+    {
+      "story_id": 32,
+      "defect_type": "minimal.indicator_repetition",
+      "evidence": "so that I can show off our level of attendance."
+    },
+    {
+      "story_id": 49,
+      "defect_type": "minimal.indicator_repetition",
+      "evidence": "so that know that my session went through ok."
+    }
+  ],
+  "summary": {
+    "total_stories": 56,
+    "total_defects": 12,
+    "defect_types_count": {
+      "minimal.indicator_repetition": 7,
+      "atomic.conjunctions": 4
+    }
+  }
+}

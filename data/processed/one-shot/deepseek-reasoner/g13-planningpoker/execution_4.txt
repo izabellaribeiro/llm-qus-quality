@@ -1,0 +1,22 @@
+{
+  "defects": [
+    {
+      "story_id": 6,
+      "defect_type": "minimal.indicator_repetition",
+      "evidence": "so that so that"
+    },
+    {
+      "story_id": 15,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "copy/paste stories"
+    }
+  ],
+  "summary": {
+    "total_stories": 53,
+    "total_defects": 2,
+    "defect_types_count": {
+      "minimal.indicator_repetition": 1,
+      "atomic.conjunctions": 1
+    }
+  }
+}

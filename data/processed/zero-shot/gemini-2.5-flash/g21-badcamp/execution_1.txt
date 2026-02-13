@@ -1,0 +1,194 @@
+```json
+{
+  "defects": [
+    {
+      "story_id": 5,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "don't have to and links"
+    },
+    {
+      "story_id": 7,
+      "defect_type": "minimal.punctuation",
+      "evidence": "attendee so that, so that we"
+    },
+    {
+      "story_id": 8,
+      "defect_type": "minimal.punctuation",
+      "evidence": "waitlist, so that so they can"
+    },
+    {
+      "story_id": 9,
+      "defect_type": "minimal.punctuation",
+      "evidence": "be accountable.."
+    },
+    {
+      "story_id": 10,
+      "defect_type": "minimal.punctuation",
+      "evidence": "exists, so that so we don't"
+    },
+    {
+      "story_id": 11,
+      "defect_type": "minimal.punctuation",
+      "evidence": "my schedule\" if there is a schedule feature on the site"
+    },
+    {
+      "story_id": 13,
+      "defect_type": "minimal.punctuation",
+      "evidence": "information Trainers can see all class attendance at first"
+    },
+    {
+      "story_id": 14,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "is shown and can be filtered"
+    },
+    {
+      "story_id": 15,
+      "defect_type": "minimal.punctuation",
+      "evidence": "offering The following information must be shown: Logo, title, trainers, location"
+    },
+    {
+      "story_id": 15,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "right class, AND the trainer"
+    },
+    {
+      "story_id": 16,
+      "defect_type": "minimal.punctuation",
+      "evidence": "marked for the following information: day and time of training"
+    },
+    {
+      "story_id": 16,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "one page AND find their class"
+    },
+    {
+      "story_id": 17,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "intro section and a list of all training offerings and promote"
+    },
+    {
+      "story_id": 19,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "lounge is and what time it is open"
+    },
+    {
+      "story_id": 21,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "pay for and become a sponsor role."
+    },
+    {
+      "story_id": 23,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "myself as and pay for a $350"
+    },
+    {
+      "story_id": 24,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "create and maintain venues"
+    },
+    {
+      "story_id": 25,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "location and see the events happening"
+    },
+    {
+      "story_id": 26,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "this sponsor and where they are thought"
+    },
+    {
+      "story_id": 29,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "this sponsor and where they are thought"
+    },
+    {
+      "story_id": 30,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "information and have my card charged"
+    },
+    {
+      "story_id": 40,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "attendence and prevent myself from accidentally"
+    },
+    {
+      "story_id": 43,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "rewarded and will be interested in sponsoring"
+    },
+    {
+      "story_id": 44,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "entice attendees and give positive feedback"
+    },
+    {
+      "story_id": 46,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "my interests, register for the event, and get day-of"
+    },
+    {
+      "story_id": 47,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "interested and able to attend."
+    },
+    {
+      "story_id": 51,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "as a sponsor and contact the sponsorship"
+    },
+    {
+      "story_id": 53,
+      "defect_type": "minimal.punctuation",
+      "evidence": "Drupal gig!."
+    },
+    {
+      "story_id": 54,
+      "defect_type": "minimal.punctuation",
+      "evidence": "schedule ."
+    },
+    {
+      "story_id": 55,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "plan my day and figure out where to go!"
+    },
+    {
+      "story_id": 55,
+      "defect_type": "minimal.punctuation",
+      "evidence": "where to go!."
+    },
+    {
+      "story_id": 56,
+      "defect_type": "minimal.punctuation",
+      "evidence": "BADCamp ."
+    },
+    {
+      "story_id": 58,
+      "defect_type": "minimal.punctuation",
+      "evidence": "schedule ."
+    },
+    {
+      "story_id": 59,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "accepted or rejected."
+    },
+    {
+      "story_id": 66,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "be awesome and financially support"
+    },
+    {
+      "story_id": 68,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "the camp and get an account on"
+    }
+  ],
+  "summary": {
+    "total_stories": 69,
+    "total_defects": 36,
+    "defect_types_count": {
+      "atomic.conjunctions": 25,
+      "minimal.punctuation": 11
+    }
+  }
+}
+```

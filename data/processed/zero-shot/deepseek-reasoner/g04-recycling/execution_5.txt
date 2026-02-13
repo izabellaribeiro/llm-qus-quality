@@ -1,0 +1,57 @@
+{
+  "defects": [
+    {
+      "story_id": 6,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "select different types of recyclable waste, so I have and get"
+    },
+    {
+      "story_id": 16,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "add or remove recycling facilities' information"
+    },
+    {
+      "story_id": 48,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "browse through the list of facolities and see"
+    },
+    {
+      "story_id": 51,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "communicate directly with the site admin and convey"
+    },
+    {
+      "story_id": 9,
+      "defect_type": "uniform.uniform",
+      "evidence": "view a map display of the public recycling bins around my area"
+    },
+    {
+      "story_id": 10,
+      "defect_type": "uniform.uniform",
+      "evidence": "view a map display of the special waste drop off sites around my area"
+    },
+    {
+      "story_id": 11,
+      "defect_type": "uniform.uniform",
+      "evidence": "view the safe disposal events currently being organised around my area"
+    },
+    {
+      "story_id": 14,
+      "defect_type": "uniform.uniform",
+      "evidence": "get feedback when I enter an invalid zip code"
+    },
+    {
+      "story_id": 20,
+      "defect_type": "uniform.uniform",
+      "evidence": "access the site and do all the other stuffs on all"
+    }
+  ],
+  "summary": {
+    "total_stories": 51,
+    "total_defects": 9,
+    "defect_types_count": {
+      "atomic.conjunctions": 4,
+      "uniform.uniform": 5
+    }
+  }
+}

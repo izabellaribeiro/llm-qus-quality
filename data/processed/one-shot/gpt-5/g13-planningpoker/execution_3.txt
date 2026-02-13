@@ -1,0 +1,22 @@
+{
+  "defects": [
+    {
+      "story_id": 27,
+      "defect_type": "minimal.brackets",
+      "evidence": "{0, 1/2, 1, 2, 3, 5, 8, etc.} or {0, 1,"
+    },
+    {
+      "story_id": 35,
+      "defect_type": "minimal.indicator_repetition",
+      "evidence": "I can see how his or her opinion has changed so I"
+    }
+  ],
+  "summary": {
+    "total_stories": 53,
+    "total_defects": 2,
+    "defect_types_count": {
+      "minimal.brackets": 1,
+      "minimal.indicator_repetition": 1
+    }
+  }
+}

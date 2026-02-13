@@ -1,0 +1,47 @@
+{
+  "defects": [
+    {
+      "story_id": 6,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "select different types of recyclable waste, so I have and get"
+    },
+    {
+      "story_id": 18,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "check transaction history and keep a record of it"
+    },
+    {
+      "story_id": 19,
+      "defect_type": "minimal.indicator_repetition",
+      "evidence": "I want to have a great UI and UX"
+    },
+    {
+      "story_id": 20,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "access the site and do all the other stuffs"
+    },
+    {
+      "story_id": 28,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "upload or delete stuff step by step"
+    },
+    {
+      "story_id": 37,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "update my information and the type of material I accept"
+    },
+    {
+      "story_id": 38,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "access to user stats and schedules"
+    }
+  ],
+  "summary": {
+    "total_stories": 44,
+    "total_defects": 7,
+    "defect_types_count": {
+      "atomic.conjunctions": 6,
+      "minimal.indicator_repetition": 1
+    }
+  }
+}

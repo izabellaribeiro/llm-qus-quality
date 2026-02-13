@@ -1,0 +1,139 @@
+{
+  "defects": [
+    {
+      "story_id": 2,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "to research requirements and to select a service"
+    },
+    {
+      "story_id": 3,
+      "defect_type": "uniform.uniform",
+      "evidence": "Request PreApplication Assistance"
+    },
+    {
+      "story_id": 7,
+      "defect_type": "uniform.uniform",
+      "evidence": "Pay Fee"
+    },
+    {
+      "story_id": 11,
+      "defect_type": "uniform.uniform",
+      "evidence": "Record an Internal Note"
+    },
+    {
+      "story_id": 12,
+      "defect_type": "uniform.uniform",
+      "evidence": "review the for compliance"
+    },
+    {
+      "story_id": 16,
+      "defect_type": "minimal.indicator_repetition",
+      "evidence": "so that I can preserve"
+    },
+    {
+      "story_id": 20,
+      "defect_type": "uniform.uniform",
+      "evidence": "So that I can finish it."
+    },
+    {
+      "story_id": 21,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "Conduct and Track Plan Amendments and Planning Studies"
+    },
+    {
+      "story_id": 22,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "access, analyze and/or export"
+    },
+    {
+      "story_id": 25,
+      "defect_type": "uniform.uniform",
+      "evidence": "impact approval/denial"
+    },
+    {
+      "story_id": 26,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "capture my response to the request in the system and also send"
+    },
+    {
+      "story_id": 32,
+      "defect_type": "uniform.uniform",
+      "evidence": "enforce the system"
+    },
+    {
+      "story_id": 34,
+      "defect_type": "uniform.uniform",
+      "evidence": "ensure service levels are met"
+    },
+    {
+      "story_id": 36,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "Conduct a Plan Review Meeting with the Applicant and record"
+    },
+    {
+      "story_id": 37,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "approve, or fail or deny"
+    },
+    {
+      "story_id": 37,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "record any conditions, clearances, or corrections"
+    },
+    {
+      "story_id": 39,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "if approved, associate it with the appropriate project"
+    },
+    {
+      "story_id": 40,
+      "defect_type": "uniform.uniform",
+      "evidence": "initiated such has a final review"
+    },
+    {
+      "story_id": 44,
+      "defect_type": "unique.identical",
+      "evidence": "As an Applicant, I want to Complete Building Development Project"
+    },
+    {
+      "story_id": 44,
+      "defect_type": "unique.identical",
+      "evidence": "receive any posted bond and/or obtain occupancy."
+    },
+    {
+      "story_id": 45,
+      "defect_type": "unique.identical",
+      "evidence": "As an Applicant, I want to Complete Building Development Project"
+    },
+    {
+      "story_id": 45,
+      "defect_type": "unique.identical",
+      "evidence": "receive any posted bond and/or obtain occupancy."
+    },
+    {
+      "story_id": 54,
+      "defect_type": "uniform.uniform",
+      "evidence": "As a l Staff member"
+    },
+    {
+      "story_id": 55,
+      "defect_type": "uniform.uniform",
+      "evidence": "I need to be notified"
+    },
+    {
+      "story_id": 59,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "send the Notice Of Violation document to the property owner and log"
+    }
+  ],
+  "summary": {
+    "total_stories": 59,
+    "total_defects": 26,
+    "defect_types_count": {
+      "atomic.conjunctions": 10,
+      "minimal.indicator_repetition": 1,
+      "unique.identical": 4,
+      "uniform.uniform": 11
+    }
+  }
+}

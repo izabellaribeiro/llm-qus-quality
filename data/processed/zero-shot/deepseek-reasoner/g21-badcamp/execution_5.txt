@@ -1,0 +1,124 @@
+{
+  "defects": [
+    {
+      "story_id": 3,
+      "defect_type": "uniform.uniform",
+      "evidence": "so that It is easier to use."
+    },
+    {
+      "story_id": 5,
+      "defect_type": "uniform.uniform",
+      "evidence": "so that the training coordinators don't have to and links to slides."
+    },
+    {
+      "story_id": 6,
+      "defect_type": "uniform.uniform",
+      "evidence": "so that we don't have duplicate spaces."
+    },
+    {
+      "story_id": 7,
+      "defect_type": "minimal.indicator_repetition",
+      "evidence": "so that, so that"
+    },
+    {
+      "story_id": 7,
+      "defect_type": "uniform.uniform",
+      "evidence": "so that we can see"
+    },
+    {
+      "story_id": 8,
+      "defect_type": "minimal.indicator_repetition",
+      "evidence": "so that so they"
+    },
+    {
+      "story_id": 8,
+      "defect_type": "uniform.uniform",
+      "evidence": "so they can be considered"
+    },
+    {
+      "story_id": 9,
+      "defect_type": "uniform.uniform",
+      "evidence": "so that they can be accountable.."
+    },
+    {
+      "story_id": 10,
+      "defect_type": "minimal.indicator_repetition",
+      "evidence": "so that so we"
+    },
+    {
+      "story_id": 10,
+      "defect_type": "uniform.uniform",
+      "evidence": "so we don't loose money"
+    },
+    {
+      "story_id": 11,
+      "defect_type": "uniform.uniform",
+      "evidence": "so that they can schedule"
+    },
+    {
+      "story_id": 12,
+      "defect_type": "uniform.uniform",
+      "evidence": "so that they can schedule"
+    },
+    {
+      "story_id": 13,
+      "defect_type": "minimal.punctuation",
+      "evidence": "Trainers can see all class attendance at first because there are so little trainers"
+    },
+    {
+      "story_id": 13,
+      "defect_type": "uniform.uniform",
+      "evidence": "so that the training coordinator doesn't have to"
+    },
+    {
+      "story_id": 15,
+      "defect_type": "minimal.punctuation",
+      "evidence": "The following information must be shown: Logo, title, trainers"
+    },
+    {
+      "story_id": 16,
+      "defect_type": "minimal.punctuation",
+      "evidence": "day and time of training, title, short summary, trainers, level"
+    },
+    {
+      "story_id": 17,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "with an intro section and a list of all training offerings and promote"
+    },
+    {
+      "story_id": 27,
+      "defect_type": "uniform.uniform",
+      "evidence": "so that pay for my sponsorship."
+    },
+    {
+      "story_id": 28,
+      "defect_type": "uniform.uniform",
+      "evidence": "so that They will be featured"
+    },
+    {
+      "story_id": 50,
+      "defect_type": "uniform.uniform",
+      "evidence": "so that recruits can learn more"
+    },
+    {
+      "story_id": 51,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "learn about posting jobs as a sponsor and contact the sponsorship person"
+    },
+    {
+      "story_id": 60,
+      "defect_type": "uniform.uniform",
+      "evidence": "so that know that my session"
+    }
+  ],
+  "summary": {
+    "total_stories": 69,
+    "total_defects": 22,
+    "defect_types_count": {
+      "uniform.uniform": 14,
+      "minimal.indicator_repetition": 3,
+      "minimal.punctuation": 3,
+      "atomic.conjunctions": 2
+    }
+  }
+}

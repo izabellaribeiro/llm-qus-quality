@@ -1,0 +1,16 @@
+{
+  "defects": [
+    {
+      "story_id": 35,
+      "defect_type": "minimal.indicator_repetition",
+      "evidence": "I can see how his or her opinion has changed so I"
+    }
+  ],
+  "summary": {
+    "total_stories": 53,
+    "total_defects": 1,
+    "defect_types_count": {
+      "minimal.indicator_repetition": 1
+    }
+  }
+}

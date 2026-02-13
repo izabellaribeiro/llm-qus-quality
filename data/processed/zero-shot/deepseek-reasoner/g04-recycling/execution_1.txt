@@ -1,0 +1,32 @@
+{
+  "defects": [
+    {
+      "story_id": 6,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "so I have and get a list"
+    },
+    {
+      "story_id": 49,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "update my information and the type"
+    },
+    {
+      "story_id": 5,
+      "defect_type": "uniform.uniform",
+      "evidence": "I want to have a flexible pick up time"
+    },
+    {
+      "story_id": 12,
+      "defect_type": "uniform.uniform",
+      "evidence": "I want to choose a flexible pick up time"
+    }
+  ],
+  "summary": {
+    "total_stories": 51,
+    "total_defects": 4,
+    "defect_types_count": {
+      "atomic.conjunctions": 2,
+      "uniform.uniform": 2
+    }
+  }
+}

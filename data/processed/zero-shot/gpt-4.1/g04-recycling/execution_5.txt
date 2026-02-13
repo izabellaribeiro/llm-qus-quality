@@ -1,0 +1,85 @@
+{
+  "defects": [
+    {
+      "story_id": 6,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "so I have and get a list of facilities"
+    },
+    {
+      "story_id": 12,
+      "defect_type": "unique.identical",
+      "evidence": "As a user, I want to have a flexible pick up time"
+    },
+    {
+      "story_id": 12,
+      "defect_type": "uniform.uniform",
+      "evidence": "choose a flexible pick up time"
+    },
+    {
+      "story_id": 15,
+      "defect_type": "minimal.punctuation",
+      "evidence": "I want to be able to create an acocunt, so that"
+    },
+    {
+      "story_id": 16,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "add or remove recycling facilities' information"
+    },
+    {
+      "story_id": 18,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "check transaction history and keep a record of it"
+    },
+    {
+      "story_id": 19,
+      "defect_type": "minimal.indicator_repetition",
+      "evidence": "so that I have a pleasant experience when navigating"
+    },
+    {
+      "story_id": 20,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "access the site and do all the other stuffs"
+    },
+    {
+      "story_id": 29,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "have my personal information kept securely in the database"
+    },
+    {
+      "story_id": 31,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "have a website that is easy to use, so that I can upload or delete stuff"
+    },
+    {
+      "story_id": 36,
+      "defect_type": "minimal.punctuation",
+      "evidence": "use bootstrap in the process of developing, so that"
+    },
+    {
+      "story_id": 37,
+      "defect_type": "minimal.punctuation",
+      "evidence": "attend some UI/UX lessons, so that I can develop"
+    },
+    {
+      "story_id": 45,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "update my information and the type of material I accept"
+    },
+    {
+      "story_id": 46,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "access to user stats and schedules"
+    }
+  ],
+  "summary": {
+    "total_stories": 48,
+    "total_defects": 14,
+    "defect_types_count": {
+      "atomic.conjunctions": 7,
+      "unique.identical": 1,
+      "uniform.uniform": 1,
+      "minimal.punctuation": 3,
+      "minimal.indicator_repetition": 1
+    }
+  }
+}

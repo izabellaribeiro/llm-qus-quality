@@ -1,0 +1,76 @@
+```json
+{
+  "defects": [
+    {
+      "story_id": 4,
+      "defect_type": "minimal.brackets",
+      "evidence": "(does this include ___)"
+    },
+    {
+      "story_id": 5,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "estimated or re-estimated"
+    },
+    {
+      "story_id": 6,
+      "defect_type": "minimal.indicator_repetition",
+      "evidence": "so that so that"
+    },
+    {
+      "story_id": 8,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "remove it and not estimate it"
+    },
+    {
+      "story_id": 15,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "copy/paste stories"
+    },
+    {
+      "story_id": 27,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "estimate with {0, 1/2, 1, 2, 3, 5, 8, etc.} or"
+    },
+    {
+      "story_id": 32,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "who has already given an estimate and who we're still"
+    },
+    {
+      "story_id": 35,
+      "defect_type": "minimal.indicator_repetition",
+      "evidence": "so that I can see"
+    },
+    {
+      "story_id": 43,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "XHTML and CSS standards"
+    },
+    {
+      "story_id": 46,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "Internet Explorer 6 and 7, Firefox 1.5 and 2"
+    },
+    {
+      "story_id": 52,
+      "defect_type": "minimal.brackets",
+      "evidence": "(estimator A)"
+    },
+    {
+      "story_id": 53,
+      "defect_type": "well_formed.no_role",
+      "evidence": "As a Mike"
+    }
+  ],
+  "summary": {
+    "total_stories": 53,
+    "total_defects": 12,
+    "defect_types_count": {
+      "minimal.brackets": 2,
+      "atomic.conjunctions": 7,
+      "minimal.indicator_repetition": 2,
+      "well_formed.no_role": 1
+    }
+  }
+}
+```

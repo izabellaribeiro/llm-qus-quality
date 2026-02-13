@@ -1,0 +1,116 @@
+{
+  "defects": [
+    {
+      "story_id": 6,
+      "defect_type": "minimal.indicator_repetition",
+      "evidence": "so that so that"
+    },
+    {
+      "story_id": 11,
+      "defect_type": "uniform.uniform",
+      "evidence": "want to have the \"estimate\" field"
+    },
+    {
+      "story_id": 27,
+      "defect_type": "minimal.brackets",
+      "evidence": "{0, 1/2, 1, 2, 3, 5, 8, etc.}"
+    },
+    {
+      "story_id": 34,
+      "defect_type": "uniform.uniform",
+      "evidence": "want to be able to change"
+    },
+    {
+      "story_id": 35,
+      "defect_type": "uniform.uniform",
+      "evidence": "want to be able to see"
+    },
+    {
+      "story_id": 37,
+      "defect_type": "uniform.uniform",
+      "evidence": "want to be able start"
+    },
+    {
+      "story_id": 38,
+      "defect_type": "uniform.uniform",
+      "evidence": "want to have the two-minute timer"
+    },
+    {
+      "story_id": 40,
+      "defect_type": "uniform.uniform",
+      "evidence": "want to always have the cards"
+    },
+    {
+      "story_id": 41,
+      "defect_type": "unique.identical",
+      "evidence": "change my estimate as long as the draw has not been completed"
+    },
+    {
+      "story_id": 43,
+      "defect_type": "uniform.uniform",
+      "evidence": "want to have written a site"
+    },
+    {
+      "story_id": 44,
+      "defect_type": "uniform.uniform",
+      "evidence": "want to have a list"
+    },
+    {
+      "story_id": 45,
+      "defect_type": "uniform.uniform",
+      "evidence": "want to have created database indexes"
+    },
+    {
+      "story_id": 46,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "Internet Explorer 6 and 7, Firefox 1.5 and 2..."
+    },
+    {
+      "story_id": 46,
+      "defect_type": "uniform.uniform",
+      "evidence": "want to have the application"
+    },
+    {
+      "story_id": 47,
+      "defect_type": "uniform.uniform",
+      "evidence": "want to have the site"
+    },
+    {
+      "story_id": 48,
+      "defect_type": "uniform.uniform",
+      "evidence": "want to have the application"
+    },
+    {
+      "story_id": 49,
+      "defect_type": "uniform.uniform",
+      "evidence": "want to be able to use"
+    },
+    {
+      "story_id": 51,
+      "defect_type": "uniform.uniform",
+      "evidence": "want to have nice error"
+    },
+    {
+      "story_id": 53,
+      "defect_type": "well_formed.no_role",
+      "evidence": "As a Mike"
+    },
+    {
+      "story_id": 53,
+      "defect_type": "uniform.uniform",
+      "evidence": "want to be able to see"
+    }
+  ],
+  "summary": {
+    "total_stories": 53,
+    "total_defects": 20,
+    "defect_types_count": {
+      "minimal.indicator_repetition": 1,
+      "uniform.uniform": 15,
+      "minimal.brackets": 1,
+      "unique.identical": 1,
+      "atomic.conjunctions": 1,
+      "well_formed.no_role": 1
+    }
+  }
+}

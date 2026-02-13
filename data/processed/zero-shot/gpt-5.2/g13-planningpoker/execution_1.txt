@@ -1,0 +1,167 @@
+{
+  "defects": [
+    {
+      "story_id": 1,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "entering a name and an optional description"
+    },
+    {
+      "story_id": 5,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "to be estimated or re-estimated"
+    },
+    {
+      "story_id": 6,
+      "defect_type": "minimal.indicator_repetition",
+      "evidence": "so that so that"
+    },
+    {
+      "story_id": 14,
+      "defect_type": "unique.identical",
+      "evidence": "import stories from a spreadsheet"
+    },
+    {
+      "story_id": 15,
+      "defect_type": "unique.identical",
+      "evidence": "copy/paste stories from a spreadsheet"
+    },
+    {
+      "story_id": 18,
+      "defect_type": "minimal.brackets",
+      "evidence": "as a HTML file"
+    },
+    {
+      "story_id": 28,
+      "defect_type": "minimal.brackets",
+      "evidence": "with {0, 1/2, 1, 2, 3, 5, 8, etc.}"
+    },
+    {
+      "story_id": 34,
+      "defect_type": "well_formed.no_means",
+      "evidence": "I want to immediately see"
+    },
+    {
+      "story_id": 34,
+      "defect_type": "uniform.uniform",
+      "evidence": "As a participant, I want to immediately see"
+    },
+    {
+      "story_id": 35,
+      "defect_type": "uniform.uniform",
+      "evidence": "As a participant, I want to be shown"
+    },
+    {
+      "story_id": 36,
+      "defect_type": "well_formed.no_means",
+      "evidence": "I want to be able to change"
+    },
+    {
+      "story_id": 36,
+      "defect_type": "uniform.uniform",
+      "evidence": "As a participant, I want to be able"
+    },
+    {
+      "story_id": 37,
+      "defect_type": "uniform.uniform",
+      "evidence": "As a participant, I want to be able"
+    },
+    {
+      "story_id": 39,
+      "defect_type": "well_formed.no_means",
+      "evidence": "I want to be able start"
+    },
+    {
+      "story_id": 39,
+      "defect_type": "uniform.uniform",
+      "evidence": "As a participant, I want to be able"
+    },
+    {
+      "story_id": 41,
+      "defect_type": "uniform.uniform",
+      "evidence": "As a participant, I want to scroll"
+    },
+    {
+      "story_id": 43,
+      "defect_type": "unique.identical",
+      "evidence": "I want to change my estimate"
+    },
+    {
+      "story_id": 43,
+      "defect_type": "uniform.uniform",
+      "evidence": "As a participant, I want to change"
+    },
+    {
+      "story_id": 45,
+      "defect_type": "uniform.uniform",
+      "evidence": "I want to have written a site"
+    },
+    {
+      "story_id": 46,
+      "defect_type": "uniform.uniform",
+      "evidence": "I want to have a list"
+    },
+    {
+      "story_id": 47,
+      "defect_type": "uniform.uniform",
+      "evidence": "I want to have created database"
+    },
+    {
+      "story_id": 48,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "Internet Explorer 6 and 7"
+    },
+    {
+      "story_id": 48,
+      "defect_type": "uniform.uniform",
+      "evidence": "I want to have the application function"
+    },
+    {
+      "story_id": 49,
+      "defect_type": "uniform.uniform",
+      "evidence": "I want to have the site comply"
+    },
+    {
+      "story_id": 50,
+      "defect_type": "uniform.uniform",
+      "evidence": "I want to have the application respond"
+    },
+    {
+      "story_id": 51,
+      "defect_type": "uniform.uniform",
+      "evidence": "I want to be able to use"
+    },
+    {
+      "story_id": 52,
+      "defect_type": "uniform.uniform",
+      "evidence": "I want to see sensible"
+    },
+    {
+      "story_id": 53,
+      "defect_type": "uniform.uniform",
+      "evidence": "I want to have nice error pages"
+    },
+    {
+      "story_id": 54,
+      "defect_type": "minimal.brackets",
+      "evidence": "by \"estimator A\""
+    },
+    {
+      "story_id": 55,
+      "defect_type": "well_formed.no_role",
+      "evidence": "As a Mike,"
+    }
+  ],
+  "summary": {
+    "total_stories": 55,
+    "total_defects": 30,
+    "defect_types_count": {
+      "atomic.conjunctions": 4,
+      "minimal.indicator_repetition": 1,
+      "unique.identical": 3,
+      "minimal.brackets": 3,
+      "well_formed.no_means": 3,
+      "uniform.uniform": 15,
+      "well_formed.no_role": 1
+    }
+  }
+}

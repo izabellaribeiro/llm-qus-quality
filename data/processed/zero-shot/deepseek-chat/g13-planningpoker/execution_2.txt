@@ -1,0 +1,42 @@
+{
+  "defects": [
+    {
+      "story_id": 6,
+      "defect_type": "minimal.indicator_repetition",
+      "evidence": "so that so that we can be flexible"
+    },
+    {
+      "story_id": 14,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "I want to import stories from a spreadsheet, so that I don't have to copy and paste each individual story."
+    },
+    {
+      "story_id": 15,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "I want to copy/paste stories from a spreadsheet, so that I can get started more quickly."
+    },
+    {
+      "story_id": 25,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "I want to create an account for the application by entering my name, email address, a password and a username, so that I can start using the application."
+    },
+    {
+      "story_id": 29,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "I want to select whether to have the team estimate with {0, 1/2, 1, 2, 3, 5, 8, etc.} or {0, 1, 2, 4, 8, 16, 32, etc.}, so that the team can use either the modified Fibonacci sequence or powers of 2."
+    },
+    {
+      "story_id": 41,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "I want to have the application function correctly in Internet Explorer 6 and 7, Firefox 1.5 and 2, and Safari 2, so that as many people as possible can fully use the application."
+    }
+  ],
+  "summary": {
+    "total_stories": 44,
+    "total_defects": 6,
+    "defect_types_count": {
+      "atomic.conjunctions": 5,
+      "minimal.indicator_repetition": 1
+    }
+  }
+}

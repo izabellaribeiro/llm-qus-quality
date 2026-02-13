@@ -1,0 +1,358 @@
+{
+  "defects": [
+    {
+      "story_id": 1,
+      "defect_type": "uniform.uniform",
+      "evidence": "As a anonymoususer, I want to view a list of sponsors"
+    },
+    {
+      "story_id": 2,
+      "defect_type": "uniform.uniform",
+      "evidence": "As a anonymoususer, I want to view a list of user profiles"
+    },
+    {
+      "story_id": 3,
+      "defect_type": "uniform.uniform",
+      "evidence": "As a trainingcoordinator, I want to email all the trainers at once"
+    },
+    {
+      "story_id": 4,
+      "defect_type": "uniform.uniform",
+      "evidence": "As a attendee, I want to have a very clear map where the buildings"
+    },
+    {
+      "story_id": 5,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "so that the training coordinators don't have to and links to slides."
+    },
+    {
+      "story_id": 6,
+      "defect_type": "uniform.uniform",
+      "evidence": "As a trainee, I want to limit to one registration per day"
+    },
+    {
+      "story_id": 7,
+      "defect_type": "minimal.indicator_repetition",
+      "evidence": "so that, so that we can see if attendend, refunded, no show."
+    },
+    {
+      "story_id": 8,
+      "defect_type": "minimal.indicator_repetition",
+      "evidence": "so that so they can be considered for a class."
+    },
+    {
+      "story_id": 9,
+      "defect_type": "minimal.indicator_repetition",
+      "evidence": "so that they can be accountable.."
+    },
+    {
+      "story_id": 10,
+      "defect_type": "minimal.indicator_repetition",
+      "evidence": "so that so we don't loose money or spots."
+    },
+    {
+      "story_id": 11,
+      "defect_type": "minimal.indicator_repetition",
+      "evidence": "so that they can schedule their event experience."
+    },
+    {
+      "story_id": 12,
+      "defect_type": "minimal.indicator_repetition",
+      "evidence": "so that they can schedule their event experience."
+    },
+    {
+      "story_id": 13,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "Trainers can see all class attendance at first because there are so little trainers and they are trusted with privacy,"
+    },
+    {
+      "story_id": 14,
+      "defect_type": "uniform.uniform",
+      "evidence": "As a trainingcoordinator, I want to have an admin view where all trainee"
+    },
+    {
+      "story_id": 15,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "so that I can choose the right class, AND the trainer can tweet and promote their class."
+    },
+    {
+      "story_id": 16,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "so that I can shop for training all with one page AND find their class on on one page."
+    },
+    {
+      "story_id": 17,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "so that I can shop for training all with one page and we can have a call for trainings for selection."
+    },
+    {
+      "story_id": 18,
+      "defect_type": "uniform.uniform",
+      "evidence": "As a anonymoususer, I want to have a link on the home page"
+    },
+    {
+      "story_id": 19,
+      "defect_type": "uniform.uniform",
+      "evidence": "As a anonymoususer, I want to find out where the coding lounge is"
+    },
+    {
+      "story_id": 20,
+      "defect_type": "uniform.uniform",
+      "evidence": "As a administrator, I want to refund sponsorship money that was processed"
+    },
+    {
+      "story_id": 21,
+      "defect_type": "uniform.uniform",
+      "evidence": "As a authenticateduser, I want to find a link on the sponsorships page"
+    },
+    {
+      "story_id": 22,
+      "defect_type": "uniform.uniform",
+      "evidence": "As a anonymoususer, I want to See a list of attendees associated"
+    },
+    {
+      "story_id": 23,
+      "defect_type": "uniform.uniform",
+      "evidence": "As a authenticateduser, I want to identify myself as and pay for"
+    },
+    {
+      "story_id": 24,
+      "defect_type": "uniform.uniform",
+      "evidence": "As a administrator, I want to create and maintain venues, so that"
+    },
+    {
+      "story_id": 25,
+      "defect_type": "uniform.uniform",
+      "evidence": "As a anonymoususer, I want to view venue details, so that I"
+    },
+    {
+      "story_id": 26,
+      "defect_type": "uniform.uniform",
+      "evidence": "As a anonymoususer, I want to see a list of the sessions"
+    },
+    {
+      "story_id": 27,
+      "defect_type": "uniform.uniform",
+      "evidence": "As a authenticateduser, I want to See a payment page to pay"
+    },
+    {
+      "story_id": 28,
+      "defect_type": "uniform.uniform",
+      "evidence": "As a administrator, I want to assign sponsors to events, trainings"
+    },
+    {
+      "story_id": 29,
+      "defect_type": "uniform.uniform",
+      "evidence": "As a anonymoususer, I want to see all events, trainings and"
+    },
+    {
+      "story_id": 30,
+      "defect_type": "uniform.uniform",
+      "evidence": "As a authenticateduser, I want to Enter payment information and have"
+    },
+    {
+      "story_id": 31,
+      "defect_type": "uniform.uniform",
+      "evidence": "As a sponsor, I want to link BADCamp attendees to my"
+    },
+    {
+      "story_id": 32,
+      "defect_type": "uniform.uniform",
+      "evidence": "As a authenticateduser, I want to update my user profile, so"
+    },
+    {
+      "story_id": 33,
+      "defect_type": "uniform.uniform",
+      "evidence": "As a anonymoususer, I want to sign up for the BADCamp"
+    },
+    {
+      "story_id": 34,
+      "defect_type": "uniform.uniform",
+      "evidence": "As a administrator, I want to tag my blog posts for"
+    },
+    {
+      "story_id": 35,
+      "defect_type": "uniform.uniform",
+      "evidence": "As a administrator, I want to create blog posts, so that"
+    },
+    {
+      "story_id": 36,
+      "defect_type": "uniform.uniform",
+      "evidence": "As a anonymoususer, I want to read the blog, so that"
+    },
+    {
+      "story_id": 37,
+      "defect_type": "uniform.uniform",
+      "evidence": "As a sponsor, I want to sponsor a summit that matches"
+    },
+    {
+      "story_id": 38,
+      "defect_type": "uniform.uniform",
+      "evidence": "As a attendee, I want to register for a summit, so"
+    },
+    {
+      "story_id": 39,
+      "defect_type": "uniform.uniform",
+      "evidence": "As a attendee, I want to get detailed directions to the"
+    },
+    {
+      "story_id": 40,
+      "defect_type": "uniform.uniform",
+      "evidence": "As a attendee, I want to see what summits I'm signed"
+    },
+    {
+      "story_id": 41,
+      "defect_type": "uniform.uniform",
+      "evidence": "As a summit coordinator, I want to see a list of"
+    },
+    {
+      "story_id": 42,
+      "defect_type": "uniform.uniform",
+      "evidence": "As a summit coordinator, I want to list basic information"
+    },
+    {
+      "story_id": 43,
+      "defect_type": "uniform.uniform",
+      "evidence": "As a summit coordinator, I want to list sponsors for my"
+    },
+    {
+      "story_id": 44,
+      "defect_type": "uniform.uniform",
+      "evidence": "As a summit coordinator, I want to list an agenda for"
+    },
+    {
+      "story_id": 45,
+      "defect_type": "uniform.uniform",
+      "evidence": "As a anonymoususer, I want to see how many seats are"
+    },
+    {
+      "story_id": 46,
+      "defect_type": "uniform.uniform",
+      "evidence": "As a anonymoususer, I want to see specific details on"
+    },
+    {
+      "story_id": 47,
+      "defect_type": "uniform.uniform",
+      "evidence": "As a anonymoususer, I want to see a list of all"
+    },
+    {
+      "story_id": 48,
+      "defect_type": "uniform.uniform",
+      "evidence": "As a anonymoususer, I want to learn about sponsorship levels,"
+    },
+    {
+      "story_id": 49,
+      "defect_type": "uniform.uniform",
+      "evidence": "As a authenticateduser, I want to use a WYSIWYG editor"
+    },
+    {
+      "story_id": 50,
+      "defect_type": "uniform.uniform",
+      "evidence": "As a sponsor, I want to Link to my sponsorship"
+    },
+    {
+      "story_id": 51,
+      "defect_type": "uniform.uniform",
+      "evidence": "As a anonymoususer, I want to learn about posting jobs"
+    },
+    {
+      "story_id": 52,
+      "defect_type": "uniform.uniform",
+      "evidence": "As a sponsor, I want to post a job, so that"
+    },
+    {
+      "story_id": 53,
+      "defect_type": "uniform.uniform",
+      "evidence": "As a authenticateduser, I want to view the job board,"
+    },
+    {
+      "story_id": 54,
+      "defect_type": "uniform.uniform",
+      "evidence": "As a administrator, I want to assign a room to a"
+    },
+    {
+      "story_id": 55,
+      "defect_type": "uniform.uniform",
+      "evidence": "As a anonymoususer, I want to see the schedule, so"
+    },
+    {
+      "story_id": 56,
+      "defect_type": "uniform.uniform",
+      "evidence": "As a anonymoususer, I want to see the final list"
+    },
+    {
+      "story_id": 57,
+      "defect_type": "uniform.uniform",
+      "evidence": "As a administrator, I want to bulk approve sessions as"
+    },
+    {
+      "story_id": 58,
+      "defect_type": "uniform.uniform",
+      "evidence": "As a administrator, I want to mark a session as"
+    },
+    {
+      "story_id": 59,
+      "defect_type": "uniform.uniform",
+      "evidence": "As a anonymoususer, I want to receive a notification when"
+    },
+    {
+      "story_id": 60,
+      "defect_type": "uniform.uniform",
+      "evidence": "As a anonymoususer, I want to receive a notification when"
+    },
+    {
+      "story_id": 61,
+      "defect_type": "uniform.uniform",
+      "evidence": "As a authenticateduser, I want to edit my session, so"
+    },
+    {
+      "story_id": 62,
+      "defect_type": "uniform.uniform",
+      "evidence": "As a anonymoususer, I want to register to speak at"
+    },
+    {
+      "story_id": 63,
+      "defect_type": "uniform.uniform",
+      "evidence": "As a authenticateduser, I want to submit a session at"
+    },
+    {
+      "story_id": 64,
+      "defect_type": "uniform.uniform",
+      "evidence": "As a sponsor, I want to personalize my sponsorship page,"
+    },
+    {
+      "story_id": 65,
+      "defect_type": "uniform.uniform",
+      "evidence": "As a anonymoususer, I want to see a list of"
+    },
+    {
+      "story_id": 66,
+      "defect_type": "uniform.uniform",
+      "evidence": "As a authenticateduser, I want to Be offered several choices"
+    },
+    {
+      "story_id": 67,
+      "defect_type": "uniform.uniform",
+      "evidence": "As a anonymoususer, I want to easily find a link"
+    },
+    {
+      "story_id": 68,
+      "defect_type": "uniform.uniform",
+      "evidence": "As a anonymoususer, I want to fill out a user"
+    },
+    {
+      "story_id": 69,
+      "defect_type": "uniform.uniform",
+      "evidence": "As a anonymoususer, I want to find session information, so"
+    }
+  ],
+  "summary": {
+    "total_stories": 69,
+    "total_defects": 69,
+    "defect_types_count": {
+      "atomic.conjunctions": 4,
+      "minimal.indicator_repetition": 6,
+      "uniform.uniform": 59
+    }
+  }
+}

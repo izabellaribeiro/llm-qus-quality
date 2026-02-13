@@ -1,0 +1,195 @@
+{
+  "defects": [
+    {
+      "story_id": 2,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "to research requirements and to select a service"
+    },
+    {
+      "story_id": 4,
+      "defect_type": "uniform.uniform",
+      "evidence": "Create a Customer Portal User Account"
+    },
+    {
+      "story_id": 5,
+      "defect_type": "uniform.uniform",
+      "evidence": "Submit Application"
+    },
+    {
+      "story_id": 6,
+      "defect_type": "uniform.uniform",
+      "evidence": "Submit Supporting Documentation"
+    },
+    {
+      "story_id": 7,
+      "defect_type": "uniform.uniform",
+      "evidence": "Pay Fee"
+    },
+    {
+      "story_id": 8,
+      "defect_type": "uniform.uniform",
+      "evidence": "Check the Status of a transaction"
+    },
+    {
+      "story_id": 9,
+      "defect_type": "uniform.uniform",
+      "evidence": "Modify my Application"
+    },
+    {
+      "story_id": 10,
+      "defect_type": "uniform.uniform",
+      "evidence": "Perform a Completeness Review"
+    },
+    {
+      "story_id": 11,
+      "defect_type": "uniform.uniform",
+      "evidence": "Record an Internal Note"
+    },
+    {
+      "story_id": 12,
+      "defect_type": "uniform.uniform",
+      "evidence": "Assign an Application for Detailed Review"
+    },
+    {
+      "story_id": 13,
+      "defect_type": "uniform.uniform",
+      "evidence": "Apply a Hold"
+    },
+    {
+      "story_id": 14,
+      "defect_type": "uniform.uniform",
+      "evidence": "Remove a Hold"
+    },
+    {
+      "story_id": 15,
+      "defect_type": "uniform.uniform",
+      "evidence": "Send a Formal Response to Applicant"
+    },
+    {
+      "story_id": 16,
+      "defect_type": "uniform.uniform",
+      "evidence": "Track  the Draft Proffers"
+    },
+    {
+      "story_id": 17,
+      "defect_type": "uniform.uniform",
+      "evidence": "Manage Approved Proffers"
+    },
+    {
+      "story_id": 18,
+      "defect_type": "uniform.uniform",
+      "evidence": "Manage Ordinances"
+    },
+    {
+      "story_id": 19,
+      "defect_type": "uniform.uniform",
+      "evidence": "Schedule a Meeting"
+    },
+    {
+      "story_id": 20,
+      "defect_type": "minimal.punctuation",
+      "evidence": "Final Action status. So that I can finish it."
+    },
+    {
+      "story_id": 20,
+      "defect_type": "uniform.uniform",
+      "evidence": "So that I can finish it."
+    },
+    {
+      "story_id": 21,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "Conduct and Track Plan Amendments and Planning Studies"
+    },
+    {
+      "story_id": 22,
+      "defect_type": "uniform.uniform",
+      "evidence": "Generate Planning-related Reports"
+    },
+    {
+      "story_id": 23,
+      "defect_type": "uniform.uniform",
+      "evidence": "Evaluate Consistency with the Comprehensive Plan"
+    },
+    {
+      "story_id": 25,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "capture my response to the request in the system and also send"
+    },
+    {
+      "story_id": 30,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "Prepare for and Support Hearing Execution"
+    },
+    {
+      "story_id": 35,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "Conduct a Plan Review Meeting with the Applicant and record"
+    },
+    {
+      "story_id": 36,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "either approve, or fail or deny the plans and record"
+    },
+    {
+      "story_id": 39,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "results have been sent to the Applicant and any downstream steps"
+    },
+    {
+      "story_id": 43,
+      "defect_type": "unique.identical",
+      "evidence": "Complete Building Development Project"
+    },
+    {
+      "story_id": 44,
+      "defect_type": "unique.identical",
+      "evidence": "Complete Building Development Project"
+    },
+    {
+      "story_id": 45,
+      "defect_type": "uniform.uniform",
+      "evidence": "so that a County inspector is assigned"
+    },
+    {
+      "story_id": 48,
+      "defect_type": "uniform.uniform",
+      "evidence": "As an Inspection Supervisor"
+    },
+    {
+      "story_id": 49,
+      "defect_type": "uniform.uniform",
+      "evidence": "Conduct Inspections"
+    },
+    {
+      "story_id": 51,
+      "defect_type": "well_formed.no_role",
+      "evidence": "As a l Staff member"
+    },
+    {
+      "story_id": 51,
+      "defect_type": "uniform.uniform",
+      "evidence": "search for Property information"
+    },
+    {
+      "story_id": 52,
+      "defect_type": "uniform.uniform",
+      "evidence": "I need to be notified"
+    },
+    {
+      "story_id": 57,
+      "defect_type": "atomic.conjunctions",
+      "evidence": "send the Notice Of Violation document to the property owner and log"
+    }
+  ],
+  "summary": {
+    "total_stories": 57,
+    "total_defects": 39,
+    "defect_types_count": {
+      "atomic.conjunctions": 9,
+      "uniform.uniform": 26,
+      "minimal.punctuation": 1,
+      "unique.identical": 2,
+      "well_formed.no_role": 1
+    }
+  }
+}
